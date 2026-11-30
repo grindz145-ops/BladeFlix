@@ -1,5 +1,86 @@
 [
  {
+  "video_id": "xeCDXacBcBY",
+  "title": "PHILL GRIPPER, PARK RIPPER - Day 4 Mex Tour 2026",
+  "channel": "Spook Wackadoo",
+  "channel_handle": "@spookwackadoo",
+  "published": "2026-11-28",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "Ca2uqv7y4JM",
+  "title": "Luke Naylor - Sunny Side Up",
+  "channel": "Hawke Trackler",
+  "channel_handle": "@HawkeTrackler",
+  "published": "2026-11-27",
+  "category": "aggressive",
+  "tags": []
+ },
+ {
+  "video_id": "RusnndUFs8g",
+  "title": "PATRYCJA NAJDA — ALRIGHT",
+  "channel": "Playlife",
+  "channel_handle": "@Playlife-Skates",
+  "published": "2026-11-27",
+  "category": "aggressive",
+  "tags": []
+ },
+ {
+  "video_id": "-hZlFi-L624",
+  "title": "Rob Thompson, Phill Gripper, and Eric Michael in Uruapan - Day 3 Mex Tour 2026",
+  "channel": "Spook Wackadoo",
+  "channel_handle": "@spookwackadoo",
+  "published": "2026-11-26",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "8g3Vb9roJf8",
+  "title": "©Plan B",
+  "channel": "Echo Skates",
+  "channel_handle": "@echoskatesofficial",
+  "published": "2026-11-26",
+  "category": "aggressive",
+  "tags": []
+ },
+ {
+  "video_id": "5R4liJCNiBI",
+  "title": "Austin Paz Plastic Pusher profile",
+  "channel": "Rollerblade",
+  "channel_handle": "@authenticrollerblade",
+  "published": "2026-11-26",
+  "category": "aggressive",
+  "tags": []
+ },
+ {
+  "video_id": "hCaviia1qx4",
+  "title": "RBISF Podcast #73",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2026-11-26",
+  "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "PcdoavlV0c4",
+  "title": "Cavin Brinkman & Niles Groenendijk B-roll Plastic Pushers 6",
+  "channel": "Plastic Pushers",
+  "channel_handle": "@PlasticPushers",
+  "published": "2026-11-25",
+  "category": "aggressive",
+  "tags": []
+ },
+ {
+  "video_id": "76yiWPWfTIk",
+  "title": "Local Session w/ Roll Meow | Aguascalientes Day 2",
+  "channel": "Spook Wackadoo",
+  "channel_handle": "@spookwackadoo",
+  "published": "2026-11-24",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "pXuDA5lMT_U",
   "title": "CERTIFYING BLADERS - Day 1 Mex Tour 2026",
   "channel": "Spook Wackadoo",
@@ -54,6 +135,17 @@
   "tags": []
  },
  {
+  "video_id": "OSOhQkjmYbk",
+  "title": "Dailies 10-25-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-11-20",
+  "original_date": "2024-10-25",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "USD Skates",
   "published": "2026-11-18",
@@ -72,6 +164,17 @@
   "channel_handle": "@unlabelledgirls"
  },
  {
+  "video_id": "1ejGiYByAF8",
+  "title": "Dailies 10-13-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-11-18",
+  "original_date": "2024-10-13",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "Hedonskate",
   "published": "2026-11-17",
@@ -88,6 +191,17 @@
   "title": "Mick Casals Plastic Pushers 6 profile",
   "video_id": "exz0PqX3-n0",
   "channel_handle": "@PlasticPushers"
+ },
+ {
+  "video_id": "sBUufcWaw5I",
+  "title": "Dailies 10-5-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-11-17",
+  "original_date": "2024-10-05",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "category": "aggressive",
@@ -117,6 +231,17 @@
   "channel_handle": "@vollkornblading"
  },
  {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2026-11-16",
+  "tags": [],
+  "title": "This is Salomon - Full movie HD",
+  "video_id": "GQWIz8iqBI8",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2004-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "bQIwQrnpsS0",
   "title": "Bizarre Skatepark in a Tiny Scottish Village",
   "channel": "Wheel Scene",
@@ -135,6 +260,15 @@
   ],
   "title": "Marius Gaile Pro Frame Part",
   "video_id": "LOK84msBWhs"
+ },
+ {
+  "video_id": "kMqwMYuVT3g",
+  "title": "SWIVEL EDIT 6",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2026-11-13",
+  "category": "wizard",
+  "tags": []
  },
  {
   "category": "contest",
@@ -211,6 +345,17 @@
   "tags": []
  },
  {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2026-11-09",
+  "tags": [],
+  "title": "Hey Dude Video Magazine Vol 2 - Full movie HD",
+  "video_id": "eiDZ8eQKdaE",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2007-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "category": "urban",
   "channel": "Powerslide",
   "channel_handle": "@powerslideinlineskates",
@@ -244,6 +389,17 @@
   "channel_handle": "@BUTTERTV"
  },
  {
+  "video_id": "aBgqQn-lJ-4",
+  "title": "Dailies 10-2-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-11-03",
+  "original_date": "2024-10-02",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "Plastic Pushers",
   "published": "2026-11-02",
@@ -260,6 +416,28 @@
   "published": "2026-11-02",
   "category": "podcasts",
   "tags": []
+ },
+ {
+  "category": "aggressive",
+  "channel": "Hedonskate",
+  "published": "2026-11-02",
+  "tags": [],
+  "title": "Old but Gold: Trash PARK (New Rokoko DVD Bonus)",
+  "video_id": "_pw2ORODHmg",
+  "channel_handle": "@hedonskate",
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2026-11-02",
+  "tags": [],
+  "title": "Hey Dude Video Magazine Vol 1 - Full movie HD",
+  "video_id": "KrQ-9SgKc9k",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
  },
  {
   "category": "aggressive",
@@ -325,6 +503,17 @@
   "channel_handle": "@PlasticPushers"
  },
  {
+  "video_id": "k81wmdvVoV0",
+  "title": "Dailies 9-29-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-10-27",
+  "original_date": "2024-09-29",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "USD Skates",
   "published": "2026-10-26",
@@ -350,6 +539,17 @@
   "published": "2026-10-26",
   "category": "podcasts",
   "tags": []
+ },
+ {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2026-10-26",
+  "tags": [],
+  "title": "Forever now - Full movie HD",
+  "video_id": "3Wu3yX8htqc",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2004-01-01",
+  "original_date_precision": "year"
  },
  {
   "category": "aggressive",
@@ -401,6 +601,28 @@
   "title": "NEW YORK [PART ONE] 4K",
   "video_id": "9truRXzdInI",
   "channel_handle": "@SourceCodeAI"
+ },
+ {
+  "video_id": "_F8230s6rK8",
+  "title": "Dailies 9-22-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-10-22",
+  "original_date": "2024-09-22",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "0rC9KTRd9PQ",
+  "title": "Dailies 9-19-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-10-22",
+  "original_date": "2024-09-19",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "category": "aggressive",
@@ -458,6 +680,15 @@
   "title": "Xuxo on the Zoom 80 Anthracite",
   "video_id": "RnjAhbW2T2Q",
   "channel_handle": "@powerslideinlineskates"
+ },
+ {
+  "video_id": "8XQ1wnz84TU",
+  "title": "TWIB Presents: “Let it Ride” - Patricio Calilung",
+  "channel": "This Week in Blade",
+  "channel_handle": "@ThisWeekinBlade",
+  "published": "2026-10-16",
+  "category": "aggressive",
+  "tags": []
  },
  {
   "category": "urban",
@@ -555,6 +786,28 @@
   "tags": []
  },
  {
+  "video_id": "DctnXaD8EKk",
+  "title": "Dailies 9-15-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-10-12",
+  "original_date": "2024-09-15",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "8qgbPjTwyaM",
+  "title": "Dailies 9-14-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-10-12",
+  "original_date": "2024-09-14",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "9A4yIHt7UuY",
   "title": "The Skatepark Left To Rot",
   "channel": "Wheel Scene",
@@ -627,6 +880,15 @@
   "channel_handle": "@wheelsceneblading",
   "published": "2026-10-04",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "vCxRMkfn8PE",
+  "title": "RADISH",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2026-10-04",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -800,6 +1062,17 @@
   "tags": []
  },
  {
+  "video_id": "qhOqq4swFWE",
+  "title": "Dailies 9-13-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-09-24",
+  "original_date": "2024-09-13",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "urban",
   "channel": "Flying Eagle Skates",
   "published": "2026-09-23",
@@ -932,6 +1205,17 @@
   "tags": []
  },
  {
+  "video_id": "vRSypr0e55M",
+  "title": "Dailies 9-7/8-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-09-16",
+  "original_date": "2024-09-07",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "contest",
   "channel": "BUTTER TV",
   "published": "2026-09-15",
@@ -1058,6 +1342,17 @@
   "title": "Razors Trip to NYC",
   "video_id": "oPym51bQdMM",
   "channel_handle": "@RazorsSkateCompany"
+ },
+ {
+  "video_id": "d7v4aaJmiLo",
+  "title": "Dailies 8-31-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-09-09",
+  "original_date": "2024-08-31",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "category": "movies",
@@ -1284,6 +1579,17 @@
   "tags": []
  },
  {
+  "video_id": "carW4e1ml-M",
+  "title": "Dailies 8-22-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-08-27",
+  "original_date": "2024-08-22",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "THEM Skates",
   "published": "2026-08-26",
@@ -1291,6 +1597,17 @@
   "title": "JON JULIO FOR BLADING CUP SANTA ANA 2026",
   "video_id": "-bFinDX-gnM",
   "channel_handle": "@themskates"
+ },
+ {
+  "video_id": "Z0gV8VEYcI4",
+  "title": "Dailies 8-18-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-08-25",
+  "original_date": "2024-08-18",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "video_id": "l975T3EjHAs",
@@ -1318,6 +1635,17 @@
   "title": "Carlos Bernal Community Cup 2026 Rollerblading",
   "video_id": "Ki_F5X1LZiE",
   "channel_handle": "@TomMoyse"
+ },
+ {
+  "video_id": "87PMBzUAA3Y",
+  "title": "Dailies 7-20/21&28- 2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-08-21",
+  "original_date": "2024-07-20",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "category": "contest",
@@ -1365,6 +1693,15 @@
   "channel_handle": "@HawkeTrackler"
  },
  {
+  "video_id": "x1Z57BovAqc",
+  "title": "CORT 2026 - 7 skateparks in 4 days",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2026-08-17",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "category": "contest",
   "channel": "Tom Moyse",
   "published": "2026-08-16",
@@ -1404,6 +1741,17 @@
   "channel_handle": "@TomMoyse"
  },
  {
+  "video_id": "0QoaTEBTgL0",
+  "title": "Dailies 7-13-2024 (Bellingham)",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-08-14",
+  "original_date": "2024-07-13",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "contest",
   "channel": "Tom Moyse",
   "published": "2026-08-13",
@@ -1429,6 +1777,17 @@
   "title": "Michael Witzemann Community Cup 2026 Rollerblading",
   "video_id": "Ldv12IhU48U",
   "channel_handle": "@TomMoyse"
+ },
+ {
+  "video_id": "YfQnUro0_bo",
+  "title": "Dailies 7-6&7-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-08-12",
+  "original_date": "2024-07-06",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "category": "contest",
@@ -1512,6 +1871,17 @@
   "channel_handle": "@dreamurethane"
  },
  {
+  "video_id": "gcPOzVtSe-I",
+  "title": "Dailies 6-30-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-08-04",
+  "original_date": "2024-06-30",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "Plastic Pushers",
   "published": "2026-08-03",
@@ -1575,6 +1945,39 @@
   "channel_handle": "@echoskatesofficial"
  },
  {
+  "video_id": "t_VJEJrtw3I",
+  "title": "Dailies 6-23-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-07-29",
+  "original_date": "2024-06-23",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "3IpD0a47-04",
+  "title": "Dailies 6-20-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-07-29",
+  "original_date": "2024-06-20",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "ZD0sCo42bDU",
+  "title": "Dailies 6-9-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-07-29",
+  "original_date": "2024-06-09",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "movies",
   "channel": "Borklyn Zoo",
   "published": "2026-07-26",
@@ -1629,6 +2032,28 @@
   "tags": []
  },
  {
+  "video_id": "m5sn602E91Y",
+  "title": "Dailies 6-2-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-07-23",
+  "original_date": "2024-06-02",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "sinEcYUk-W8",
+  "title": "Dailies 5-26-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-07-23",
+  "original_date": "2024-05-26",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "movies",
   "channel": "Plastic Pushers",
   "published": "2026-07-22",
@@ -1636,6 +2061,17 @@
   "title": "Austin Paz B-roll Plastic Pushers 6",
   "video_id": "16giqJt53LI",
   "channel_handle": "@PlasticPushers"
+ },
+ {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2026-07-20",
+  "tags": [],
+  "title": "Quest for the Holy Rail - Full movie",
+  "video_id": "O2PsGCblUE4",
+  "channel_handle": "@premiumrolling",
+  "original_date": "1996-01-01",
+  "original_date_precision": "year"
  },
  {
   "video_id": "mY7Oww8C38E",
@@ -1746,6 +2182,17 @@
   "tags": []
  },
  {
+  "video_id": "mmtC6aPHXBc",
+  "title": "Dailies 5-23-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-07-09",
+  "original_date": "2024-05-23",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "Wheel Scene",
   "published": "2026-07-07",
@@ -1801,6 +2248,17 @@
   "title": "City of love | Zepe Fadialas skating Paris",
   "video_id": "Jnay9gbKevg",
   "channel_handle": "@FlyingEagleSkates"
+ },
+ {
+  "video_id": "J2K2Mn1Qz4U",
+  "title": "Dailies 5-19-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-06-29",
+  "original_date": "2024-05-19",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "video_id": "JzwuKzgPn9g",
@@ -1941,6 +2399,26 @@
   "tags": []
  },
  {
+  "video_id": "-Iad3AGXNwQ",
+  "title": "Dailies 5-15-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-06-09",
+  "original_date": "2024-05-15",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "TJ_HJd3mwtY",
+  "title": "Miles from Nowhere",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2026-06-09",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "Bodega Boys NYC",
   "published": "2026-06-08",
@@ -2002,11 +2480,31 @@
   "tags": []
  },
  {
+  "video_id": "__YLjfNn4Ak",
+  "title": "Swivel Council: Episode 6 re:Turn re:Cap with Colin",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2026-06-03",
+  "category": "podcasts",
+  "tags": []
+ },
+ {
   "video_id": "CNtxbBNbTD8",
   "title": "TINY - Episode 36",
   "channel": "Hawke Trackler",
   "channel_handle": "@HawkeTrackler",
   "published": "2026-06-02",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "BFY-38jzAGo",
+  "title": "Dailies 5-11-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-06-02",
+  "original_date": "2024-05-11",
+  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -2018,6 +2516,17 @@
   "title": "distirak",
   "video_id": "EtYnh7hDcng",
   "channel_handle": "@krispiess"
+ },
+ {
+  "video_id": "wUyAxAmtC28",
+  "title": "Dailies 4-28-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-06-01",
+  "original_date": "2024-04-28",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "video_id": "Mq0rsh-o16A",
@@ -2125,6 +2634,17 @@
   "channel_handle": "@usdskatesofficial"
  },
  {
+  "video_id": "bRlFAeLXF2c",
+  "title": "Dailies 4-24-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-05-15",
+  "original_date": "2024-04-24",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "5D8pU27oCNU",
   "title": "RBISF Podcast #57",
   "channel": "ROLLERBLADING IS STILL FUN",
@@ -2196,6 +2716,17 @@
   "channel_handle": "@wheelsceneblading",
   "published": "2026-05-06",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "PTKvVmdHA0I",
+  "title": "Dailies 4-21-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-05-06",
+  "original_date": "2024-04-21",
+  "original_date_precision": "day",
+  "category": "vlogs",
   "tags": []
  },
  {
@@ -2358,6 +2889,17 @@
   "channel_handle": "@mft225"
  },
  {
+  "video_id": "KJM0uFCuvq4",
+  "title": "Dailies 4-13-2024 (Wenatchee)",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-04-22",
+  "original_date": "2024-04-13",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "MFT",
   "published": "2026-04-20",
@@ -2473,6 +3015,17 @@
   "title": "SeanColet || SkyBlue",
   "video_id": "XrHnaA-zlKc",
   "channel_handle": "@razorsskatecompany"
+ },
+ {
+  "video_id": "C-OkJ3q2OH8",
+  "title": "Dailies 4-7-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-04-14",
+  "original_date": "2024-04-07",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "category": "aggressive",
@@ -2610,6 +3163,17 @@
   "title": "INFERNO - SPARKS",
   "video_id": "5G_oDlZOVww",
   "channel_handle": "@Inferno_Skate"
+ },
+ {
+  "video_id": "vYmJOUpdJb0",
+  "title": "Dailies 4-1-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-03-30",
+  "original_date": "2024-04-01",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "category": "contest",
@@ -2841,6 +3405,17 @@
   "tags": []
  },
  {
+  "video_id": "ZHk-qTJkZ20",
+  "title": "Dailies 3-17-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-03-05",
+  "original_date": "2024-03-17",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "KHyxMh7G-_4",
   "title": "MIC'D UP! Ilia Savosin at Winter Clash 2026!",
   "channel": "Spook Wackadoo",
@@ -2866,6 +3441,17 @@
   "published": "2026-03-02",
   "category": "vlogs",
   "tags": []
+ },
+ {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2026-03-02",
+  "tags": [],
+  "title": "Adapt Stolen Moments - Full movie HD",
+  "video_id": "mEfoA0wGbWA",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2005-01-01",
+  "original_date_precision": "year"
  },
  {
   "category": "aggressive",
@@ -3019,6 +3605,17 @@
  },
  {
   "category": "aggressive",
+  "channel": "Premium Rolling",
+  "published": "2026-02-23",
+  "tags": [],
+  "title": "Sixwonsix Blood Pride & True - Leftovers",
+  "video_id": "7kC-XVwTcKg",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2008-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "category": "aggressive",
   "channel": "Faction Skate Company",
   "published": "2026-02-22",
   "tags": [
@@ -3137,6 +3734,17 @@
   "channel_handle": "@WatermelonRollTV"
  },
  {
+  "video_id": "xhah_r4qmuo",
+  "title": "Dailies 3-14-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-02-13",
+  "original_date": "2024-03-14",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "Echo Skates",
   "published": "2026-02-12",
@@ -3185,6 +3793,17 @@
   "tags": []
  },
  {
+  "video_id": "hmv4td7Txjc",
+  "title": "Joey McGarry - Best of Wizard Frame Testing (2014 - 2015)",
+  "channel": "Mushroom Blading",
+  "channel_handle": "@MushroomBlading",
+  "published": "2026-02-06",
+  "category": "wizard",
+  "tags": [],
+  "original_date": "2015-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "category": "aggressive",
   "channel": "Cougar Skates",
   "published": "2026-02-05",
@@ -3210,6 +3829,17 @@
   "title": "GC TWNTY FIVE",
   "video_id": "U7QBok3oFIg",
   "channel_handle": "@Ghettocommunity1"
+ },
+ {
+  "video_id": "1DjKjfLBOCs",
+  "title": "Dailies 3-6-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-02-03",
+  "original_date": "2024-03-06",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "category": "aggressive",
@@ -3321,6 +3951,17 @@
   "video_id": "N1Kv0sMQx0g"
  },
  {
+  "video_id": "jrBGzXw2cps",
+  "title": "Dailies 2-23-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-01-26",
+  "original_date": "2024-02-23",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "Q-XWeesZO_g",
   "title": "Jumbo: 4 the Streets (episode 42)",
   "channel": "jumbo",
@@ -3360,6 +4001,17 @@
   "channel_handle": "@ROLLERBLADINGISSTILLFUN",
   "published": "2026-01-22",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "hjXt85R6cS4",
+  "title": "Dailies 2-4-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-01-20",
+  "original_date": "2024-02-04",
+  "original_date_precision": "day",
+  "category": "vlogs",
   "tags": []
  },
  {
@@ -3406,6 +4058,15 @@
   "title": "David and Alex",
   "video_id": "11HXQZ3s0Sc",
   "channel_handle": "@DEADwheels"
+ },
+ {
+  "video_id": "Z9GCneMFLlk",
+  "title": "Wizard skating handplant research",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2026-01-16",
+  "category": "wizard",
+  "tags": []
  },
  {
   "video_id": "2LwGS4yzIdo",
@@ -3465,6 +4126,17 @@
   "tags": []
  },
  {
+  "video_id": "Z06LH5QAh6U",
+  "title": "Dailies 1-28-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-01-12",
+  "original_date": "2024-01-28",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "t-Js1ME0bXI",
   "title": "Jumbo: 4 the Streets (episode 41)",
   "channel": "jumbo",
@@ -3513,6 +4185,15 @@
   "channel_handle": "@burzatorden"
  },
  {
+  "video_id": "3roQMpYeUrY",
+  "title": "VISIONBOX | Frames",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2026-01-07",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "Dream Urethane",
   "published": "2026-01-06",
@@ -3520,6 +4201,17 @@
   "title": "Zach Leavell - Saturdays",
   "video_id": "LNn92TTNfTc",
   "channel_handle": "@dreamurethane"
+ },
+ {
+  "video_id": "-4dOpVDnj4Y",
+  "title": "Dailies 1-21-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2026-01-06",
+  "original_date": "2024-01-21",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "category": "aggressive",
@@ -3579,6 +4271,26 @@
   "channel_handle": "@Roces1952"
  },
  {
+  "video_id": "yrvHtSpQ_CM",
+  "title": "Dailies 1-14-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2025-12-31",
+  "original_date": "2024-01-14",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "s9tA_c9maNI",
+  "title": "Epic Roller Dance Battle in an Abandoned Warehouse",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-12-31",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "Jordan Williams",
   "published": "2025-12-30",
@@ -3601,6 +4313,35 @@
   "title": "\"To Me, For Me\" Starring Toby Yau #inlineskating #rollerblading #skating",
   "video_id": "fC8Zf793uUs",
   "channel_handle": "@RobKellett"
+ },
+ {
+  "video_id": "I7DOKUvOv-k",
+  "title": "Field Report 011",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2025-12-30",
+  "category": "wizard",
+  "tags": []
+ },
+ {
+  "video_id": "eX6A8jBfVJ8",
+  "title": "Swivel Council: Episode 5 with Ryan Benner and Nathan Bentley",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-12-30",
+  "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "Wb7pFb7S9NY",
+  "title": "Dailies 1-11-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2025-12-29",
+  "original_date": "2024-01-11",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
  },
  {
   "video_id": "ItWhD78Lyi4",
@@ -3768,6 +4509,17 @@
   "tags": []
  },
  {
+  "video_id": "EHIvbO323N0",
+  "title": "Dailies 1-6-2024",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2025-12-22",
+  "original_date": "2024-01-06",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "Inferno Skate",
   "published": "2025-12-21",
@@ -3821,6 +4573,17 @@
   "channel_handle": "@ROLLERBLADINGISSTILLFUN",
   "published": "2025-12-18",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "1i4cQ_aJoks",
+  "title": "Dailies 12-31-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2025-12-18",
+  "original_date": "2023-12-31",
+  "original_date_precision": "day",
+  "category": "vlogs",
   "tags": []
  },
  {
@@ -3905,6 +4668,17 @@
   "tags": []
  },
  {
+  "video_id": "mYOwRzX20p8",
+  "title": "Dailies 12-17-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2025-12-11",
+  "original_date": "2023-12-17",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "Plastic Pushers",
   "published": "2025-12-10",
@@ -3928,6 +4702,17 @@
   "channel": "L.O.W Academy",
   "channel_handle": "@LOWSkateAcademyDK",
   "published": "2025-12-10",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "bYuZVBSpLkM",
+  "title": "Dailies 12-10-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2025-12-10",
+  "original_date": "2023-12-10",
+  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -4049,6 +4834,17 @@
   "tags": []
  },
  {
+  "video_id": "kAKgOXCNh9U",
+  "title": "Dailies 12-3-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2025-12-03",
+  "original_date": "2023-12-03",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "5oXIh91xs8I",
   "title": "Mexico Blading Tour! Ep 1. Mexico City",
   "channel": "Spook Wackadoo",
@@ -4103,6 +4899,17 @@
   "tags": []
  },
  {
+  "video_id": "Ekq8krLK4GE",
+  "title": "Dailies 11-26-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2025-11-25",
+  "original_date": "2023-11-26",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "category": "aggressive",
   "channel": "FANTOM MEDIA",
   "published": "2025-11-24",
@@ -4127,6 +4934,15 @@
   "channel_handle": "@PlasticPushers",
   "published": "2025-11-22",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "C3b0LBzse_s",
+  "title": "Wintry park skating on the K2 Grid",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-11-22",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -4165,6 +4981,37 @@
   "channel": "Hawke Trackler",
   "channel_handle": "@HawkeTrackler",
   "published": "2025-11-19",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "_rbks3ajJh4",
+  "title": "Swivel Council: Episode 4 with Pietro and Dan",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-11-19",
+  "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "Be6LR_7xhis",
+  "title": "Dailies 11-19-2023 \"Albert\"",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2025-11-18",
+  "original_date": "2023-11-19",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "VFRMWCKoyzY",
+  "title": "Dailies 11-16-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2025-11-18",
+  "original_date": "2023-11-16",
+  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -4272,12 +5119,41 @@
   "tags": []
  },
  {
+  "video_id": "hczXPaYjFbo",
+  "title": "Dailies 11-5-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2025-11-03",
+  "original_date": "2023-11-05",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "aPHOSxR45PI",
+  "title": "Field Report 010",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2025-11-03",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "33ij8ZpW8ak",
   "title": "Tom Moyse VS. Nils Jansons (Roces M12 Peace)",
   "channel": "ROLLERBLADING IS STILL FUN",
   "channel_handle": "@ROLLERBLADINGISSTILLFUN",
   "published": "2025-11-01",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "K8hSDT9dADQ",
+  "title": "TOEJAM - Paresthesia",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-11-01",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -4330,6 +5206,15 @@
   "tags": []
  },
  {
+  "video_id": "zC2eiYgDEdE",
+  "title": "Swivel Council: Episode 3 with Nicola Torelli",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-10-25",
+  "category": "podcasts",
+  "tags": []
+ },
+ {
   "video_id": "uyiMd0rEquw",
   "title": "Jumbo: 4 the Streets (episode 39)",
   "channel": "jumbo",
@@ -4357,6 +5242,15 @@
   "channel_handle": "@feetblading",
   "published": "2025-10-17",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "guQ_iIGByyI",
+  "title": "High Standards - Leon Basin",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2025-10-17",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -4450,6 +5344,15 @@
   "tags": []
  },
  {
+  "video_id": "Ut-eMjMFMR4",
+  "title": "Swivel Council: Episode 2",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-10-04",
+  "category": "podcasts",
+  "tags": []
+ },
+ {
   "video_id": "dJM1dNRorCY",
   "title": "RBISF Podcast #32 w/ Jan Welch - Dream Urethane, Daily Bread, Steal this Video, Quatro, 4x4 & more!",
   "channel": "ROLLERBLADING IS STILL FUN",
@@ -4513,6 +5416,15 @@
   "tags": []
  },
  {
+  "video_id": "nR--9THO1rY",
+  "title": "Working 2 trick combos on aggressive skates",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-09-20",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "reFzvwVTJok",
   "title": "RBISF Podcast #30 - OK Showdown recap, CC Results, Razor's Botched Upload, Insta clips & New Edits!",
   "channel": "ROLLERBLADING IS STILL FUN",
@@ -4549,6 +5461,17 @@
   "tags": []
  },
  {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2025-09-15",
+  "tags": [],
+  "title": "The Big Break - Full movie HD",
+  "video_id": "XwHRUBpoEww",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2004-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "4So0WvJLb-c",
   "title": "Oklahoma Showdown finals 2025 Live Stream",
   "channel": "ROLLERBLADING IS STILL FUN",
@@ -4576,6 +5499,15 @@
   "tags": []
  },
  {
+  "video_id": "cOn0AepU4Us",
+  "title": "Flatland Practic 110 - Adapt + ONE 2nd round",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-09-11",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "Z2lcW44fiGQ",
   "title": "NotBadJam 4, BLADE CONTEST (Łódź Poland)",
   "channel": "CJ Wellsmore",
@@ -4583,6 +5515,17 @@
   "published": "2025-09-09",
   "category": "vlogs",
   "tags": []
+ },
+ {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2025-09-08",
+  "tags": [],
+  "title": "Démodé - Full movie HD",
+  "video_id": "XDZqambMMKs",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2004-01-01",
+  "original_date_precision": "year"
  },
  {
   "video_id": "cCb0B3PWCNo",
@@ -4621,6 +5564,15 @@
   "channel_handle": "@lauskinit"
  },
  {
+  "video_id": "0vvf4EC340U",
+  "title": "Swivel Council: Episode 1",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-09-01",
+  "category": "podcasts",
+  "tags": []
+ },
+ {
   "video_id": "iFhl3tNz3L8",
   "title": "Getting My Groove Back // Aggressive Inline Skating",
   "channel": "Back to Blading",
@@ -4657,12 +5609,30 @@
   "tags": []
  },
  {
+  "video_id": "km2s5yfrrX4",
+  "title": "High speed tricks in new carbon skates",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-08-26",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "Hw2ZwMoxfZc",
   "title": "RBISF Podcast #26 -Community Cup, Faction tour, Arlo's church, Best skate bag, Insta clips, and more",
   "channel": "ROLLERBLADING IS STILL FUN",
   "channel_handle": "@ROLLERBLADINGISSTILLFUN",
   "published": "2025-08-21",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "mySUI1-39fU",
+  "title": "VISIONBOX | Space",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2025-08-16",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -4711,6 +5681,17 @@
   "tags": []
  },
  {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2025-07-28",
+  "tags": [],
+  "title": "Hyphy 3 - Full movie HD",
+  "video_id": "uST9K6Me__Y",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2007-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "29Bnp2lURiQ",
   "title": "RBISF Podcast #24 J Sully returns! Electric Skates, Windy City Riot, Clips and Edits, Kelso's pants!",
   "channel": "ROLLERBLADING IS STILL FUN",
@@ -4729,6 +5710,17 @@
   "tags": []
  },
  {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2025-07-21",
+  "tags": [],
+  "title": "Hyphy 2 - Full movie HD",
+  "video_id": "NSL7Z16US-M",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "xjJ-4MJdXkk",
   "title": "RBISF Podcast #23-Vert skating, Armed Robbery, Who should get USD skate, Trackler clowns Savosin!",
   "channel": "ROLLERBLADING IS STILL FUN",
@@ -4736,6 +5728,17 @@
   "published": "2025-07-19",
   "category": "podcasts",
   "tags": []
+ },
+ {
+  "video_id": "HkuS_Mwq1gA",
+  "title": "1994 NISS Taco Bell National In Line Skate Series Show #2 Venice Beach, CA ESPN 2",
+  "channel": "NISSTV",
+  "channel_handle": "@NissTV8",
+  "published": "2025-07-19",
+  "category": "contest",
+  "tags": [],
+  "original_date": "1994-01-01",
+  "original_date_precision": "year"
  },
  {
   "video_id": "PhXNPOqFHtE",
@@ -4774,6 +5777,15 @@
   "tags": []
  },
  {
+  "video_id": "DYZgAiEXuHc",
+  "title": "Re:Turn Berlin 2025 Re:Cap",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-06-25",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "KTrpIHB_XLY",
   "title": "TINY - Episode 23",
   "channel": "Hawke Trackler",
@@ -4807,6 +5819,15 @@
   "channel_handle": "@IQONBRAND",
   "published": "2025-06-20",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "F0MTUoB3Lvg",
+  "title": "VISIONBOX | Tricks",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2025-06-20",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -4864,6 +5885,15 @@
   "tags": []
  },
  {
+  "video_id": "z2EWcSb3VPQ",
+  "title": "TOEJAM",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-06-08",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "0m67xX_kKwo",
   "title": "Back Skating Durham // Aggressive Inline Skating",
   "channel": "Back to Blading",
@@ -4889,6 +5919,17 @@
   "published": "2025-06-02",
   "category": "podcasts",
   "tags": []
+ },
+ {
+  "video_id": "CA0nD-EPtpw",
+  "title": "1994 NISS Episode 1 || Taco Bell National Inline Skate Series || Pacific Palisades, CA",
+  "channel": "NISSTV",
+  "channel_handle": "@NissTV8",
+  "published": "2025-06-02",
+  "category": "contest",
+  "tags": [],
+  "original_date": "1994-01-01",
+  "original_date_precision": "year"
  },
  {
   "category": "movies",
@@ -4917,6 +5958,15 @@
   "channel_handle": "@IQONBRAND",
   "published": "2025-05-30",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "mBTcrYz_XVA",
+  "title": "An evening in Berlin",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-05-27",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -4962,6 +6012,15 @@
   "channel_handle": "@ROLLERBLADINGISSTILLFUN",
   "published": "2025-05-10",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "rI-yxa9-hF4",
+  "title": "VISIONBOX | Flowers",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2025-05-06",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -5032,6 +6091,17 @@
   "tags": []
  },
  {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2025-04-21",
+  "tags": [],
+  "title": "Solar - Full movie HD",
+  "video_id": "Kyrjakl-1X8",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2008-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "T5X7LW3hYms",
   "title": "RBISF Podcast #17 - Does image matter? Tariffs, NISS, Will these trends come back? w/ Aarin Gates",
   "channel": "ROLLERBLADING IS STILL FUN",
@@ -5077,6 +6147,26 @@
   "tags": []
  },
  {
+  "video_id": "aLHMS4fCtO4",
+  "title": "Mile High Swively Boppers: 2024 Sessions",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-04-11",
+  "category": "wizard",
+  "tags": []
+ },
+ {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2025-04-07",
+  "tags": [],
+  "title": "We Are Valo 3 - Full movie HD",
+  "video_id": "IfCI5KMdQc0",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2008-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "gzBv8dK2fno",
   "title": "RBISF Podcast #15 - Future of skate comps, Are bladers their own worst enemy? Love to hate",
   "channel": "ROLLERBLADING IS STILL FUN",
@@ -5095,6 +6185,15 @@
   "tags": []
  },
  {
+  "video_id": "TsV9jXLSYFg",
+  "title": "VISIONBOX | The Gazelle",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2025-04-04",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "nygVBzFnlAA",
   "title": "Skating In Brownsville NYC most dangerous Neighborhood  //Episode 22 // Streets",
   "channel": "DynoVfr",
@@ -5110,6 +6209,24 @@
   "channel_handle": "@dynovfr",
   "published": "2025-04-01",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "5LGe1p9dmmo",
+  "title": "Swivel Edit 5",
+  "channel": "InWheelLife",
+  "channel_handle": "@inwheellife",
+  "published": "2025-04-01",
+  "category": "wizard",
+  "tags": []
+ },
+ {
+  "video_id": "u-0uLzntKTw",
+  "title": "Pontifiskating Vol. 1 - My new Wizard Advanced 100/80",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-04-01",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -5146,6 +6263,15 @@
   "title": "CHRONOTROPIC",
   "video_id": "8h-5Y9WBGF0",
   "channel_handle": "@name.productions"
+ },
+ {
+  "video_id": "wvbMdPITmMw",
+  "title": "VISIONBOX | Pilot",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2025-03-26",
+  "category": "wizard",
+  "tags": []
  },
  {
   "video_id": "MIcuId31NTM",
@@ -5455,6 +6581,17 @@
  },
  {
   "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2025-01-27",
+  "tags": [],
+  "title": "Life + 4 - Full movie",
+  "video_id": "ts2lJDgf9UQ",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2003-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "category": "movies",
   "channel": "Gabriel Hyden & Stephan Mohr",
   "channel_handle": null,
   "date_approx": true,
@@ -5490,6 +6627,15 @@
   "channel_handle": "@jumpstreetpodcast",
   "published": "2025-01-15",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "dDvCVFUiJkI",
+  "title": "Swively Bop Sesh 13 - LoHi V3",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2025-01-10",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -5536,6 +6682,17 @@
   "published": "2024-12-27",
   "category": "podcasts",
   "tags": []
+ },
+ {
+  "category": "movies",
+  "channel": "Putfile",
+  "published": "2024-12-27",
+  "tags": [],
+  "title": "Black Market (2005) HQ",
+  "video_id": "wHSVbaEOBcQ",
+  "channel_handle": "@PutfileRollerblading",
+  "original_date": "2005-01-01",
+  "original_date_precision": "year"
  },
  {
   "category": "movies",
@@ -5590,6 +6747,17 @@
   "published": "2024-12-19",
   "category": "vlogs",
   "tags": []
+ },
+ {
+  "category": "movies",
+  "channel": "Putfile",
+  "published": "2024-12-18",
+  "tags": [],
+  "title": "We Are Valo (2005)",
+  "video_id": "6d95mTw9j70",
+  "channel_handle": "@PutfileRollerblading",
+  "original_date": "2004-01-01",
+  "original_date_precision": "year"
  },
  {
   "category": "movies",
@@ -5682,12 +6850,32 @@
   "tags": []
  },
  {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2024-12-02",
+  "tags": [],
+  "title": "Senate Day of the Rope - Full movie",
+  "video_id": "gff7Z1AirbI",
+  "channel_handle": "@premiumrolling",
+  "original_date": "1998-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "BUbXsMEQfXc",
   "title": "BZ Schabernack: Chrome",
   "channel": "Borklyn Zoo",
   "channel_handle": "@BorklynZoo",
   "published": "2024-12-01",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "z8nkmYSbCMo",
+  "title": "Field Report 008",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2024-11-30",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -5772,6 +6960,17 @@
   "tags": []
  },
  {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2024-11-11",
+  "tags": [],
+  "title": "Cirque Duh Sol Eh ? - Full movie + Bonus",
+  "video_id": "m-kQVTW_zOo",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2004-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "rLMBZ7r4HlQ",
   "title": "BZ Schabernack: Wetter",
   "channel": "Borklyn Zoo",
@@ -5808,6 +7007,17 @@
   "tags": []
  },
  {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2024-11-04",
+  "tags": [],
+  "title": "VideoGroove VG22 Coast to Coast - Full movie HD",
+  "video_id": "ym-RU702-fY",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2003-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "e4oT8ZEJATU",
   "title": "BZ Schabernack: Guten Rutsch",
   "channel": "Borklyn Zoo",
@@ -5823,17 +7033,6 @@
   "channel_handle": "@ROLLERBLADINGISSTILLFUN",
   "published": "2024-10-27",
   "category": "aggressive",
-  "tags": []
- },
- {
-  "video_id": "OSOhQkjmYbk",
-  "title": "Dailies 10-25-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-11-20",
-  "original_date": "2024-10-25",
-  "original_date_precision": "day",
-  "category": "vlogs",
   "tags": []
  },
  {
@@ -5874,23 +7073,23 @@
  },
  {
   "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2024-10-14",
+  "tags": [],
+  "title": "Roces Face the Music - Full movie HD",
+  "video_id": "WJC23EerDds",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2005-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "category": "movies",
   "channel": "EXPRESS YOUTUBE",
   "published": "2024-10-13",
   "tags": [],
   "title": "Northern Frights",
   "video_id": "uixkhiOy-N8",
   "channel_handle": "@express.youtube.channel"
- },
- {
-  "video_id": "1ejGiYByAF8",
-  "title": "Dailies 10-13-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-11-18",
-  "original_date": "2024-10-13",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
  },
  {
   "video_id": "J5ZKatVz3Sg",
@@ -5916,28 +7115,6 @@
   "channel": "Borklyn Zoo",
   "channel_handle": "@BorklynZoo",
   "published": "2024-10-06",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "sBUufcWaw5I",
-  "title": "Dailies 10-5-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-11-17",
-  "original_date": "2024-10-05",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "aBgqQn-lJ-4",
-  "title": "Dailies 10-2-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-11-03",
-  "original_date": "2024-10-02",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -5974,17 +7151,6 @@
   "channel": "Spook Wackadoo",
   "channel_handle": "@spookwackadoo",
   "published": "2024-09-29",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "k81wmdvVoV0",
-  "title": "Dailies 9-29-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-10-27",
-  "original_date": "2024-09-29",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -6034,17 +7200,6 @@
   "tags": []
  },
  {
-  "video_id": "_F8230s6rK8",
-  "title": "Dailies 9-22-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-10-22",
-  "original_date": "2024-09-22",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "GCBwb6186zE",
   "title": "Jump Street Podcast Episode 164 With Ryan Parker",
   "channel": "Jump Street Podcast",
@@ -6063,44 +7218,11 @@
   "tags": []
  },
  {
-  "video_id": "0rC9KTRd9PQ",
-  "title": "Dailies 9-19-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-10-22",
-  "original_date": "2024-09-19",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "uAoL-Og1RoY",
   "title": "TINY - Episode 17",
   "channel": "Hawke Trackler",
   "channel_handle": "@HawkeTrackler",
   "published": "2024-09-16",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "DctnXaD8EKk",
-  "title": "Dailies 9-15-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-10-12",
-  "original_date": "2024-09-15",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "8qgbPjTwyaM",
-  "title": "Dailies 9-14-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-10-12",
-  "original_date": "2024-09-14",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -6141,14 +7263,12 @@
   "tags": []
  },
  {
-  "video_id": "qhOqq4swFWE",
-  "title": "Dailies 9-13-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-09-24",
-  "original_date": "2024-09-13",
-  "original_date_precision": "day",
-  "category": "vlogs",
+  "video_id": "OBD2aY4nirA",
+  "title": "Swively Bop Sesh 12 - campus lilypads",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-09-13",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -6199,17 +7319,6 @@
   "tags": []
  },
  {
-  "video_id": "vRSypr0e55M",
-  "title": "Dailies 9-7/8-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-09-16",
-  "original_date": "2024-09-07",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "1xfKA_iview",
   "title": "Faction TACTICS Premiere Weekend! | Aggressive Inline Vlog",
   "channel": "Spook Wackadoo",
@@ -6246,17 +7355,6 @@
   "tags": []
  },
  {
-  "video_id": "d7v4aaJmiLo",
-  "title": "Dailies 8-31-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-09-09",
-  "original_date": "2024-08-31",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "jDzW3iwbPOo",
   "title": "TINY - Episode 16",
   "channel": "Hawke Trackler",
@@ -6284,14 +7382,12 @@
   "tags": []
  },
  {
-  "video_id": "carW4e1ml-M",
-  "title": "Dailies 8-22-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-08-27",
-  "original_date": "2024-08-22",
-  "original_date_precision": "day",
-  "category": "vlogs",
+  "video_id": "2Yx4B9Xab6k",
+  "title": "L8 Nite Blading Adventure on K2’s",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-08-23",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -6327,17 +7423,6 @@
   "channel": "Borklyn Zoo",
   "channel_handle": "@BorklynZoo",
   "published": "2024-08-18",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "Z0gV8VEYcI4",
-  "title": "Dailies 8-18-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-08-25",
-  "original_date": "2024-08-18",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -6387,6 +7472,15 @@
   "tags": []
  },
  {
+  "video_id": "OCJAvW9KQWc",
+  "title": "CORT 2024",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-08-06",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "category": "movies",
   "channel": "Premium Rolling",
   "published": "2024-08-05",
@@ -6411,6 +7505,15 @@
   "channel_handle": "@ROLLERBLADINGISSTILLFUN",
   "published": "2024-08-03",
   "category": "aggressive",
+  "tags": []
+ },
+ {
+  "video_id": "I5UDc8KQoJg",
+  "title": "Finding Flow on K2 Grid boots with Endless 90’s",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-08-02",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -6450,14 +7553,12 @@
   "tags": []
  },
  {
-  "video_id": "87PMBzUAA3Y",
-  "title": "Dailies 7-20/21&28- 2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-08-21",
-  "original_date": "2024-07-20",
-  "original_date_precision": "day",
-  "category": "vlogs",
+  "video_id": "t3qzdB15lxs",
+  "title": "Swively Bop Sesh 11 - Regis University @ Night",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-07-21",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -6524,17 +7625,6 @@
   "tags": []
  },
  {
-  "video_id": "0QoaTEBTgL0",
-  "title": "Dailies 7-13-2024 (Bellingham)",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-08-14",
-  "original_date": "2024-07-13",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "category": "movies",
   "channel": "Inferno Skate",
   "published": "2024-07-08",
@@ -6542,17 +7632,6 @@
   "title": "Inferno - IN & OUT",
   "video_id": "8j-ELbze3lY",
   "channel_handle": "@Inferno_Skate"
- },
- {
-  "video_id": "YfQnUro0_bo",
-  "title": "Dailies 7-6&7-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-08-12",
-  "original_date": "2024-07-06",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
  },
  {
   "video_id": "_gkv2cfT0J8",
@@ -6566,22 +7645,20 @@
   "tags": []
  },
  {
+  "video_id": "xbvoD3Ml2n0",
+  "title": "Swively Bop Sesh 10 - East side street, park, flat",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-07-01",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "5EMxuhvfKwQ",
   "title": "BZ Schabernack: Abrechnung",
   "channel": "Borklyn Zoo",
   "channel_handle": "@BorklynZoo",
   "published": "2024-06-30",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "gcPOzVtSe-I",
-  "title": "Dailies 6-30-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-08-04",
-  "original_date": "2024-06-30",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -6622,17 +7699,6 @@
   "tags": []
  },
  {
-  "video_id": "t_VJEJrtw3I",
-  "title": "Dailies 6-23-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-07-29",
-  "original_date": "2024-06-23",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "bRZMmI-l8Jw",
   "title": "EP 2 - 20 Miles Down! | Operation Ohio '24 - 150 Mile Distance Skating",
   "channel": "Spook Wackadoo",
@@ -6656,17 +7722,6 @@
   "channel": "Spook Wackadoo",
   "channel_handle": "@spookwackadoo",
   "published": "2024-06-20",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "3IpD0a47-04",
-  "title": "Dailies 6-20-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-07-29",
-  "original_date": "2024-06-20",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -6698,14 +7753,12 @@
   "tags": []
  },
  {
-  "video_id": "ZD0sCo42bDU",
-  "title": "Dailies 6-9-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-07-29",
-  "original_date": "2024-06-09",
-  "original_date_precision": "day",
-  "category": "vlogs",
+  "video_id": "G5XeTcNv6jE",
+  "title": "SWIVEL EDIT 4",
+  "channel": "InWheelLife",
+  "channel_handle": "@inwheellife",
+  "published": "2024-06-08",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -6718,22 +7771,29 @@
   "tags": []
  },
  {
+  "video_id": "6KBJvTshYKc",
+  "title": "Return Berlin 2024 - Full vlog",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-06-05",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "f8uI3TFLU_g",
+  "title": "Swively Bop Sesh 9 - Campus bops with special guests",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-06-04",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "soskvnddIjk",
   "title": "BZ Schabernack: Bergauf",
   "channel": "Borklyn Zoo",
   "channel_handle": "@BorklynZoo",
   "published": "2024-06-02",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "m5sn602E91Y",
-  "title": "Dailies 6-2-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-07-23",
-  "original_date": "2024-06-02",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -6756,15 +7816,15 @@
   "tags": []
  },
  {
-  "video_id": "sinEcYUk-W8",
-  "title": "Dailies 5-26-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-07-23",
-  "original_date": "2024-05-26",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
+  "category": "movies",
+  "channel": "La Roulette",
+  "published": "2024-05-28",
+  "tags": [],
+  "title": "La Passion - Colorvideo",
+  "video_id": "ib1udMZo2Cc",
+  "channel_handle": "@laroulette2015",
+  "original_date": "2001-01-01",
+  "original_date_precision": "year"
  },
  {
   "video_id": "FKg0PZTl4zE",
@@ -6772,17 +7832,6 @@
   "channel": "Hawke Trackler",
   "channel_handle": "@HawkeTrackler",
   "published": "2024-05-23",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "mmtC6aPHXBc",
-  "title": "Dailies 5-23-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-07-09",
-  "original_date": "2024-05-23",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -6796,12 +7845,12 @@
   "tags": []
  },
  {
-  "video_id": "J2K2Mn1Qz4U",
-  "title": "Dailies 5-19-2024",
+  "video_id": "AHMzFX5g2O4",
+  "title": "Dailies 10-27-2023",
   "channel": "Per Diems",
   "channel_handle": "@PerDiems",
-  "published": "2026-06-29",
-  "original_date": "2024-05-19",
+  "published": "2024-05-17",
+  "original_date": "2023-10-27",
   "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
@@ -6812,17 +7861,6 @@
   "channel": "Hawke Trackler",
   "channel_handle": "@HawkeTrackler",
   "published": "2024-05-15",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "-Iad3AGXNwQ",
-  "title": "Dailies 5-15-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-06-09",
-  "original_date": "2024-05-15",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -6845,17 +7883,6 @@
   "tags": []
  },
  {
-  "video_id": "BFY-38jzAGo",
-  "title": "Dailies 5-11-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-06-02",
-  "original_date": "2024-05-11",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "jw_nPjSNy2I",
   "title": "Tom Moyse's Controversial Opinions",
   "channel": "Jump Street Podcast",
@@ -6863,6 +7890,17 @@
   "published": "2024-05-10",
   "category": "podcasts",
   "tags": []
+ },
+ {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2024-05-10",
+  "tags": [],
+  "title": "Chris Farmer - Through the looking glass - Full movie HD",
+  "video_id": "aQW3yrBTi8A",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2008-01-01",
+  "original_date_precision": "year"
  },
  {
   "video_id": "3TBtulRwrl0",
@@ -6910,6 +7948,24 @@
   "tags": []
  },
  {
+  "video_id": "xUWUoJoybV8",
+  "title": "Swively Bop Sesh 8 - LoHi Spots V2",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-05-03",
+  "category": "wizard",
+  "tags": []
+ },
+ {
+  "video_id": "6AyLv9Ou0-A",
+  "title": "Cruising with 40 skate friends in Central Park, CO",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-05-03",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "MLGumEOYbME",
   "title": "Dre Powell's Take On Mushroom Blading",
   "channel": "Jump Street Podcast",
@@ -6925,6 +7981,17 @@
   "channel_handle": "@jumpstreetpodcast",
   "published": "2024-05-01",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "ZjZ2rOqh4a0",
+  "title": "Dailies 10-22-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2024-04-30",
+  "original_date": "2023-10-22",
+  "original_date_precision": "day",
+  "category": "vlogs",
   "tags": []
  },
  {
@@ -6955,33 +8022,22 @@
   "tags": []
  },
  {
-  "video_id": "wUyAxAmtC28",
-  "title": "Dailies 4-28-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-06-01",
-  "original_date": "2024-04-28",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "bRlFAeLXF2c",
-  "title": "Dailies 4-24-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-05-15",
-  "original_date": "2024-04-24",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "dGI5TpbuWIw",
   "title": "TINY - Episode 9",
   "channel": "Hawke Trackler",
   "channel_handle": "@HawkeTrackler",
   "published": "2024-04-23",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "qcFMs7Kj1i8",
+  "title": "Dailies 10-19-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2024-04-23",
+  "original_date": "2023-10-19",
+  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -6995,14 +8051,21 @@
   "tags": []
  },
  {
-  "video_id": "PTKvVmdHA0I",
-  "title": "Dailies 4-21-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-05-06",
-  "original_date": "2024-04-21",
-  "original_date_precision": "day",
-  "category": "vlogs",
+  "video_id": "iCz8OVDTPpA",
+  "title": "Come skate Downtown Denver with me and 40 friends",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-04-18",
+  "category": "wizard",
+  "tags": []
+ },
+ {
+  "video_id": "1njVBeDvjt4",
+  "title": "Swively Bop Sesh 7 - Campus Courtyard",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-04-16",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -7020,17 +8083,6 @@
   "channel": "Back to Blading",
   "channel_handle": "@backtoblading",
   "published": "2024-04-15",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "KJM0uFCuvq4",
-  "title": "Dailies 4-13-2024 (Wenatchee)",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-04-22",
-  "original_date": "2024-04-13",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -7053,14 +8105,23 @@
   "tags": []
  },
  {
-  "video_id": "C-OkJ3q2OH8",
-  "title": "Dailies 4-7-2024",
+  "video_id": "yhrucSypeTA",
+  "title": "Dailies 10-12-2023",
   "channel": "Per Diems",
   "channel_handle": "@PerDiems",
-  "published": "2026-04-14",
-  "original_date": "2024-04-07",
+  "published": "2024-04-08",
+  "original_date": "2023-10-12",
   "original_date_precision": "day",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "TKdAUJr_yuo",
+  "title": "SF Trippin’",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-04-05",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -7082,12 +8143,12 @@
   "tags": []
  },
  {
-  "video_id": "vYmJOUpdJb0",
-  "title": "Dailies 4-1-2024",
+  "video_id": "7tOO7PXW1ME",
+  "title": "Dailies 10-7-2023",
   "channel": "Per Diems",
   "channel_handle": "@PerDiems",
-  "published": "2026-03-30",
-  "original_date": "2024-04-01",
+  "published": "2024-04-01",
+  "original_date": "2023-10-07",
   "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
@@ -7108,6 +8169,17 @@
   "channel_handle": "@jumpstreetpodcast",
   "published": "2024-03-27",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "HVj0IFxsukQ",
+  "title": "Dailies 9-23/24-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2024-03-26",
+  "original_date": "2023-09-23",
+  "original_date_precision": "day",
+  "category": "vlogs",
   "tags": []
  },
  {
@@ -7137,6 +8209,17 @@
   "video_id": "OW28d6AXTLY"
  },
  {
+  "video_id": "hOd_34-yLkk",
+  "title": "Dailies 9-10-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2024-03-19",
+  "original_date": "2023-09-10",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "U6OOKhFA7us",
   "title": "Jumbo: Barcelona Day 2 (episode 25)",
   "channel": "jumbo",
@@ -7155,25 +8238,12 @@
   "tags": []
  },
  {
-  "video_id": "ZHk-qTJkZ20",
-  "title": "Dailies 3-17-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-03-05",
-  "original_date": "2024-03-17",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "xhah_r4qmuo",
-  "title": "Dailies 3-14-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-02-13",
-  "original_date": "2024-03-14",
-  "original_date_precision": "day",
-  "category": "vlogs",
+  "video_id": "vCwWdydVCnM",
+  "title": "Swively Bop Sesh 6 - Auraria Campus Jubilee",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-03-18",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -7204,6 +8274,26 @@
   "tags": []
  },
  {
+  "video_id": "Xk4ohyIrKFs",
+  "title": "Dailies 9-14-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2024-03-11",
+  "original_date": "2023-09-14",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "j1Rlmn-PY4U",
+  "title": "Swively Bop Sesh 5 - New camcorder!! Maximum zoooommm",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-03-10",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "wAFjPCDEf8k",
   "title": "Bobi Spassov, Kate Bedrata Q&A \"IN & OUT\" Winterclash 2024",
   "channel": "Jump Street Podcast",
@@ -7222,15 +8312,15 @@
   "tags": []
  },
  {
-  "video_id": "1DjKjfLBOCs",
-  "title": "Dailies 3-6-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-02-03",
-  "original_date": "2024-03-06",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2024-03-08",
+  "tags": [],
+  "title": "Clip 3 - Full movie",
+  "video_id": "H65MChTZZqA",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
  },
  {
   "video_id": "44MkH30eZZQ",
@@ -7247,6 +8337,17 @@
   "channel": "Spook Wackadoo",
   "channel_handle": "@spookwackadoo",
   "published": "2024-03-04",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "l226ylvm_7Y",
+  "title": "Dailies 9-6-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2024-03-04",
+  "original_date": "2023-09-06",
+  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -7305,22 +8406,22 @@
   "tags": []
  },
  {
+  "video_id": "45kF07UwG3k",
+  "title": "Dailies 9-4-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2024-02-26",
+  "original_date": "2023-09-04",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "3Ym1PjHpyB8",
   "title": "Skater Migration 2024 Day 3",
   "channel": "BINY",
   "channel_handle": "@BINY_Channel",
   "published": "2024-02-23",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "jrBGzXw2cps",
-  "title": "Dailies 2-23-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-01-26",
-  "original_date": "2024-02-23",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -7340,6 +8441,17 @@
   "channel_handle": "@jumpstreetpodcast",
   "published": "2024-02-20",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "nMbabLuD11U",
+  "title": "Dailies 9-1-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2024-02-20",
+  "original_date": "2023-09-01",
+  "original_date_precision": "day",
+  "category": "vlogs",
   "tags": []
  },
  {
@@ -7406,6 +8518,28 @@
   "tags": []
  },
  {
+  "video_id": "hgGs4LMnFWo",
+  "title": "Dailies 8-30-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2024-02-12",
+  "original_date": "2023-08-30",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "category": "movies",
+  "channel": "Premium Rolling",
+  "published": "2024-02-10",
+  "tags": [],
+  "title": "4x4 Drip drop - Full movie HD",
+  "video_id": "0-lsaQcLJRQ",
+  "channel_handle": "@premiumrolling",
+  "original_date": "2008-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "ifVPf151_EU",
   "title": "Platform Episode 75 - Scott Quinn...again",
   "channel": "Wheel Scene",
@@ -7433,14 +8567,12 @@
   "tags": []
  },
  {
-  "video_id": "hjXt85R6cS4",
-  "title": "Dailies 2-4-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2026-01-20",
-  "original_date": "2024-02-04",
-  "original_date_precision": "day",
-  "category": "vlogs",
+  "video_id": "Zanbm0LUmEc",
+  "title": "Swively Bop Sesh 4 - Rockered Prophets at DU",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-01-31",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -7471,12 +8603,12 @@
   "tags": []
  },
  {
-  "video_id": "Z06LH5QAh6U",
-  "title": "Dailies 1-28-2024",
+  "video_id": "FpFahrYVc_k",
+  "title": "Dailies 8-19-2023 (Portland/Vancouver)",
   "channel": "Per Diems",
   "channel_handle": "@PerDiems",
-  "published": "2026-01-12",
-  "original_date": "2024-01-28",
+  "published": "2024-01-29",
+  "original_date": "2023-08-19",
   "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
@@ -7527,12 +8659,12 @@
   "tags": []
  },
  {
-  "video_id": "-4dOpVDnj4Y",
-  "title": "Dailies 1-21-2024",
+  "video_id": "aqVWtF0y5MM",
+  "title": "Dailies 8-13-2023",
   "channel": "Per Diems",
   "channel_handle": "@PerDiems",
-  "published": "2026-01-06",
-  "original_date": "2024-01-21",
+  "published": "2024-01-22",
+  "original_date": "2023-08-13",
   "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
@@ -7574,6 +8706,17 @@
   "tags": []
  },
  {
+  "video_id": "5RGGMQohf7I",
+  "title": "Dailies 8-12-2023 (And JT's P2 Offload from the past couple weeks).",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2024-01-16",
+  "original_date": "2023-08-12",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "Ix7_l0jmE6M",
   "title": "Jumbo: 4 the Streets (episode 22)",
   "channel": "jumbo",
@@ -7583,14 +8726,12 @@
   "tags": []
  },
  {
-  "video_id": "yrvHtSpQ_CM",
-  "title": "Dailies 1-14-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2025-12-31",
-  "original_date": "2024-01-14",
-  "original_date_precision": "day",
-  "category": "vlogs",
+  "video_id": "irjGtHR0IEs",
+  "title": "Swively Bop Sesh 3 - Four-story underground garage",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2024-01-15",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -7612,17 +8753,6 @@
   "tags": []
  },
  {
-  "video_id": "Wb7pFb7S9NY",
-  "title": "Dailies 1-11-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2025-12-29",
-  "original_date": "2024-01-11",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "M9MxAyx-L8o",
   "title": "Endless Blading Show Episode 6 – The Boot Show",
   "channel": "Endless Blading Co.",
@@ -7638,6 +8768,17 @@
   "channel_handle": "@jumpstreetpodcast",
   "published": "2024-01-09",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "5MpaCsuuzdU",
+  "title": "Dailies 8-2-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2024-01-08",
+  "original_date": "2023-08-02",
+  "original_date_precision": "day",
+  "category": "vlogs",
   "tags": []
  },
  {
@@ -7659,17 +8800,6 @@
   "tags": []
  },
  {
-  "video_id": "EHIvbO323N0",
-  "title": "Dailies 1-6-2024",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2025-12-22",
-  "original_date": "2024-01-06",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "category": "movies",
   "channel": "Premium Rolling",
   "published": "2024-01-04",
@@ -7688,17 +8818,6 @@
   "channel_handle": "@VibraluxMedia"
  },
  {
-  "video_id": "1i4cQ_aJoks",
-  "title": "Dailies 12-31-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2025-12-18",
-  "original_date": "2023-12-31",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "category": "movies",
   "channel": "Gawds Brand",
   "published": "2023-12-29",
@@ -7714,6 +8833,17 @@
   "channel_handle": "@jumpstreetpodcast",
   "published": "2023-12-27",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "pe8eRUFaHdQ",
+  "title": "Dailies 7-30-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2023-12-27",
+  "original_date": "2023-07-30",
+  "original_date_precision": "day",
+  "category": "vlogs",
   "tags": []
  },
  {
@@ -7735,22 +8865,22 @@
   "tags": []
  },
  {
+  "video_id": "Yzseef3zX-8",
+  "title": "Dailies 7-27-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2023-12-21",
+  "original_date": "2023-07-27",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "0K4ni1RnhoI",
   "title": "Jumbo: 4 the Streets (episode 20)",
   "channel": "jumbo",
   "channel_handle": "@jumboblading",
   "published": "2023-12-17",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "mYOwRzX20p8",
-  "title": "Dailies 12-17-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2025-12-11",
-  "original_date": "2023-12-17",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -7791,12 +8921,23 @@
   "tags": []
  },
  {
-  "video_id": "bYuZVBSpLkM",
-  "title": "Dailies 12-10-2023",
+  "video_id": "aOOvtyvLuCA",
+  "title": "Dailies 7-23-2023",
   "channel": "Per Diems",
   "channel_handle": "@PerDiems",
-  "published": "2025-12-10",
-  "original_date": "2023-12-10",
+  "published": "2023-12-08",
+  "original_date": "2023-07-23",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "sIiD59uE1BE",
+  "title": "Dailies 7-15-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2023-12-08",
+  "original_date": "2023-07-15",
   "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
@@ -7847,14 +8988,12 @@
   "tags": []
  },
  {
-  "video_id": "kAKgOXCNh9U",
-  "title": "Dailies 12-3-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2025-12-03",
-  "original_date": "2023-12-03",
-  "original_date_precision": "day",
-  "category": "vlogs",
+  "video_id": "P8W4OyRxzB8",
+  "title": "Swively Bop Sesh 2 - LoHi Spot Tour",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2023-12-04",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -7867,14 +9006,23 @@
   "tags": []
  },
  {
-  "video_id": "Ekq8krLK4GE",
-  "title": "Dailies 11-26-2023",
+  "video_id": "m8Wo50ZSZ2Q",
+  "title": "Dailies 7-9-2023",
   "channel": "Per Diems",
   "channel_handle": "@PerDiems",
-  "published": "2025-11-25",
-  "original_date": "2023-11-26",
+  "published": "2023-11-27",
+  "original_date": "2023-07-09",
   "original_date_precision": "day",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "xiINp31c3HQ",
+  "title": "Swively Bop Sesh 1 - Hitting 5 Spots in Downtown Denver",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2023-11-27",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -7914,12 +9062,12 @@
   "tags": []
  },
  {
-  "video_id": "Be6LR_7xhis",
-  "title": "Dailies 11-19-2023 \"Albert\"",
+  "video_id": "DUDfxfYxEL4",
+  "title": "Dailies 6-24-2023",
   "channel": "Per Diems",
   "channel_handle": "@PerDiems",
-  "published": "2025-11-18",
-  "original_date": "2023-11-19",
+  "published": "2023-11-20",
+  "original_date": "2023-06-24",
   "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
@@ -7931,17 +9079,6 @@
   "channel_handle": "@ROLLERBLADINGISSTILLFUN",
   "published": "2023-11-18",
   "category": "contest",
-  "tags": []
- },
- {
-  "video_id": "VFRMWCKoyzY",
-  "title": "Dailies 11-16-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2025-11-18",
-  "original_date": "2023-11-16",
-  "original_date_precision": "day",
-  "category": "vlogs",
   "tags": []
  },
  {
@@ -7999,6 +9136,26 @@
   "tags": []
  },
  {
+  "video_id": "hsRt54xDcKg",
+  "title": "Dailies 6-14-2023",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2023-11-13",
+  "original_date": "2023-06-14",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "fhvo0zvstmU",
+  "title": "Wizard skating at the Louisville, CO skatepark and outdoor rink",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2023-11-11",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "9OCZhHjjIrY",
   "title": "Endless Blading Show Episode 4 – Arc Frames",
   "channel": "Endless Blading Co.",
@@ -8035,6 +9192,17 @@
   "tags": []
  },
  {
+  "video_id": "b-adn7zsHXM",
+  "title": "Dailies Trip to Bellingham 5-13-23",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2023-11-07",
+  "original_date": "2023-05-13",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
   "video_id": "RxBeTFjzPgo",
   "title": "Powhatan Skate Park in Arlington, VA // Aggressive Inline Skating",
   "channel": "Back to Blading",
@@ -8044,12 +9212,23 @@
   "tags": []
  },
  {
-  "video_id": "hczXPaYjFbo",
-  "title": "Dailies 11-5-2023",
+  "video_id": "XniH8poMuF0",
+  "title": "Dailies 5-7-23",
   "channel": "Per Diems",
   "channel_handle": "@PerDiems",
-  "published": "2025-11-03",
-  "original_date": "2023-11-05",
+  "published": "2023-11-03",
+  "original_date": "2023-05-07",
+  "original_date_precision": "day",
+  "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "XwBovma2c5g",
+  "title": "Dailies  4-30-23",
+  "channel": "Per Diems",
+  "channel_handle": "@PerDiems",
+  "published": "2023-11-03",
+  "original_date": "2023-04-30",
   "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
@@ -8078,17 +9257,6 @@
   "channel": "CJ Wellsmore",
   "channel_handle": "@CJWellsmore",
   "published": "2023-10-27",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "AHMzFX5g2O4",
-  "title": "Dailies 10-27-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-05-17",
-  "original_date": "2023-10-27",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -8134,17 +9302,6 @@
   "channel": "Spook Wackadoo",
   "channel_handle": "@spookwackadoo",
   "published": "2023-10-22",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "ZjZ2rOqh4a0",
-  "title": "Dailies 10-22-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-04-30",
-  "original_date": "2023-10-22",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -8212,17 +9369,6 @@
   "tags": []
  },
  {
-  "video_id": "qcFMs7Kj1i8",
-  "title": "Dailies 10-19-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-04-23",
-  "original_date": "2023-10-19",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "e-Q7fZ2K3rE",
   "title": "EP.2 Let The Insanity Ensue - Ramp and Camp Fall '23 | Aggressive Inline",
   "channel": "Spook Wackadoo",
@@ -8255,17 +9401,6 @@
   "channel": "Back to Blading",
   "channel_handle": "@backtoblading",
   "published": "2023-10-16",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "yhrucSypeTA",
-  "title": "Dailies 10-12-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-04-08",
-  "original_date": "2023-10-12",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -8315,17 +9450,6 @@
   "tags": []
  },
  {
-  "video_id": "7tOO7PXW1ME",
-  "title": "Dailies 10-7-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-04-01",
-  "original_date": "2023-10-07",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "iMJk-7z1fhg",
   "title": "Ep.3 Hood Panda Arrives! - theCompound Non-Event #COMPTENT | Aggressive Inline",
   "channel": "Spook Wackadoo",
@@ -8371,6 +9495,17 @@
   "tags": []
  },
  {
+  "category": "movies",
+  "channel": "La Roulette",
+  "published": "2023-10-04",
+  "tags": [],
+  "title": "FISE 2003",
+  "video_id": "1IZvB-p-0X0",
+  "channel_handle": "@laroulette2015",
+  "original_date": "2003-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "ZXNY1ITrNPs",
   "title": "Jumbo: 4 the Streets (episode 15)",
   "channel": "jumbo",
@@ -8407,22 +9542,53 @@
   "tags": []
  },
  {
+  "video_id": "8SwS8fzGC6g",
+  "title": "Outro Credits - RBISF (2006)",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2023-09-28",
+  "category": "aggressive",
+  "tags": [],
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "video_id": "JTt4-WeMedA",
+  "title": "Allen Skatepark - RBISF (2006)",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2023-09-28",
+  "category": "aggressive",
+  "tags": [],
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "video_id": "7p1JM2lcS5k",
+  "title": "Fall Section - RBISF (2006)",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2023-09-28",
+  "category": "aggressive",
+  "tags": [],
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "video_id": "Vn5NhRQzY28",
+  "title": "Field Report 006",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2023-09-27",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "dnW5sVciIKU",
   "title": "Jumbo: Oklahoma Showdown",
   "channel": "jumbo",
   "channel_handle": "@jumboblading",
   "published": "2023-09-26",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "HVj0IFxsukQ",
-  "title": "Dailies 9-23/24-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-03-26",
-  "original_date": "2023-09-23",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -8436,15 +9602,92 @@
   "tags": []
  },
  {
-  "video_id": "Xk4ohyIrKFs",
-  "title": "Dailies 9-14-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-03-11",
-  "original_date": "2023-09-14",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
+  "video_id": "wUYEKaM8_Do",
+  "title": "John Sullivan - RBISF (2006)",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2023-09-15",
+  "category": "aggressive",
+  "tags": [],
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "video_id": "hTM2D7dtvHo",
+  "title": "Micah Simmang - RBISF (2006)",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2023-09-15",
+  "category": "aggressive",
+  "tags": [],
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "video_id": "yxyNxSgkwU4",
+  "title": "Montage 2 - RBISF (2006)",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2023-09-15",
+  "category": "aggressive",
+  "tags": [],
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "video_id": "yOnnqEC5_BA",
+  "title": "Perry Moseley - RBISF (2006)",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2023-09-15",
+  "category": "aggressive",
+  "tags": [],
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "video_id": "05Y8WH4hI-g",
+  "title": "Josh Glowicki - RBISF (2006)",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2023-09-15",
+  "category": "aggressive",
+  "tags": [],
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "video_id": "b3ebX_CX6G4",
+  "title": "Fritz Peitzner - RBISF (2006)",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2023-09-15",
+  "category": "aggressive",
+  "tags": [],
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "video_id": "lqo6ml8zPJY",
+  "title": "RBISF INTRO (2006)",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2023-09-15",
+  "category": "aggressive",
+  "tags": [],
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
+ },
+ {
+  "video_id": "P6aFBp-zQ1Y",
+  "title": "Montage 1 - RBISF (2006)",
+  "channel": "ROLLERBLADING IS STILL FUN",
+  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
+  "published": "2023-09-15",
+  "category": "aggressive",
+  "tags": [],
+  "original_date": "2006-01-01",
+  "original_date_precision": "year"
  },
  {
   "video_id": "fJ9-mTf7VGk",
@@ -8465,14 +9708,12 @@
   "tags": []
  },
  {
-  "video_id": "hOd_34-yLkk",
-  "title": "Dailies 9-10-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-03-19",
-  "original_date": "2023-09-10",
-  "original_date_precision": "day",
-  "category": "vlogs",
+  "video_id": "uy3J5Oc0NOg",
+  "title": "Field Report 005",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2023-09-08",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -8485,88 +9726,11 @@
   "tags": []
  },
  {
-  "video_id": "l226ylvm_7Y",
-  "title": "Dailies 9-6-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-03-04",
-  "original_date": "2023-09-06",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "45kF07UwG3k",
-  "title": "Dailies 9-4-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-02-26",
-  "original_date": "2023-09-04",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "nMbabLuD11U",
-  "title": "Dailies 9-1-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-02-20",
-  "original_date": "2023-09-01",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "hgGs4LMnFWo",
-  "title": "Dailies 8-30-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-02-12",
-  "original_date": "2023-08-30",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "FpFahrYVc_k",
-  "title": "Dailies 8-19-2023 (Portland/Vancouver)",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-01-29",
-  "original_date": "2023-08-19",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "lASJAYRowuk",
   "title": "JUMBO Game of Blade: Heath VS Ant",
   "channel": "jumbo",
   "channel_handle": "@jumboblading",
   "published": "2023-08-15",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "aqVWtF0y5MM",
-  "title": "Dailies 8-13-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-01-22",
-  "original_date": "2023-08-13",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "5RGGMQohf7I",
-  "title": "Dailies 8-12-2023 (And JT's P2 Offload from the past couple weeks).",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-01-16",
-  "original_date": "2023-08-12",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -8595,28 +9759,6 @@
   "channel_handle": "@endlessblading",
   "published": "2023-08-02",
   "category": "podcasts",
-  "tags": []
- },
- {
-  "video_id": "5MpaCsuuzdU",
-  "title": "Dailies 8-2-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2024-01-08",
-  "original_date": "2023-08-02",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "pe8eRUFaHdQ",
-  "title": "Dailies 7-30-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2023-12-27",
-  "original_date": "2023-07-30",
-  "original_date_precision": "day",
-  "category": "vlogs",
   "tags": []
  },
  {
@@ -8649,28 +9791,6 @@
   "tags": []
  },
  {
-  "video_id": "Yzseef3zX-8",
-  "title": "Dailies 7-27-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2023-12-21",
-  "original_date": "2023-07-27",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "aOOvtyvLuCA",
-  "title": "Dailies 7-23-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2023-12-08",
-  "original_date": "2023-07-23",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "7U_-794rBG0",
   "title": "The Rules Of S.K.A.T.E.",
   "channel": "Jump Street Podcast",
@@ -8689,23 +9809,21 @@
   "tags": []
  },
  {
+  "video_id": "p2baFh2BlTc",
+  "title": "Swivels and Compressions",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2023-07-22",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "dqixa6ecP6Y",
   "title": "Live reaction video - Bobi Spassov's Candy Project",
   "channel": "BLADING on The Brain",
   "channel_handle": "@BladingOnTheBrain",
   "published": "2023-07-17",
   "category": "podcasts",
-  "tags": []
- },
- {
-  "video_id": "sIiD59uE1BE",
-  "title": "Dailies 7-15-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2023-12-08",
-  "original_date": "2023-07-15",
-  "original_date_precision": "day",
-  "category": "vlogs",
   "tags": []
  },
  {
@@ -8725,17 +9843,6 @@
   "title": "POTION",
   "video_id": "rTX3YRwI-uc",
   "channel_handle": "@JoZenk"
- },
- {
-  "video_id": "m8Wo50ZSZ2Q",
-  "title": "Dailies 7-9-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2023-11-27",
-  "original_date": "2023-07-09",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
  },
  {
   "video_id": "Ps3jniNXyus",
@@ -8801,17 +9908,6 @@
   "channel_handle": "@SKATEFANTOM"
  },
  {
-  "video_id": "DUDfxfYxEL4",
-  "title": "Dailies 6-24-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2023-11-20",
-  "original_date": "2023-06-24",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "EfG2GY7IkJ0",
   "title": "Stop 2:  Portage Skatepark - Summer of Cess Skatepark Tours 23 | Aggressive Inline",
   "channel": "Spook Wackadoo",
@@ -8826,17 +9922,6 @@
   "channel": "Spook Wackadoo",
   "channel_handle": "@spookwackadoo",
   "published": "2023-06-20",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "hsRt54xDcKg",
-  "title": "Dailies 6-14-2023",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2023-11-13",
-  "original_date": "2023-06-14",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -8874,6 +9959,15 @@
   "channel_handle": "@jumpstreetpodcast",
   "published": "2023-06-10",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "7la-X8uUYzo",
+  "title": "Swivel Council Edit #3",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2023-06-08",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -8994,17 +10088,6 @@
   "tags": []
  },
  {
-  "video_id": "b-adn7zsHXM",
-  "title": "Dailies Trip to Bellingham 5-13-23",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2023-11-07",
-  "original_date": "2023-05-13",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "F6WosGvlAWo",
   "title": "Micah Yeager Making \"Novelty\" Tricks Look Good",
   "channel": "Jump Street Podcast",
@@ -9041,33 +10124,11 @@
   "tags": []
  },
  {
-  "video_id": "XniH8poMuF0",
-  "title": "Dailies 5-7-23",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2023-11-03",
-  "original_date": "2023-05-07",
-  "original_date_precision": "day",
-  "category": "vlogs",
-  "tags": []
- },
- {
   "video_id": "GrkKxiu_ujA",
   "title": "Jumbo: 4 the Streets (episode 9)",
   "channel": "jumbo",
   "channel_handle": "@jumboblading",
   "published": "2023-05-02",
-  "category": "vlogs",
-  "tags": []
- },
- {
-  "video_id": "XwBovma2c5g",
-  "title": "Dailies  4-30-23",
-  "channel": "Per Diems",
-  "channel_handle": "@PerDiems",
-  "published": "2023-11-03",
-  "original_date": "2023-04-30",
-  "original_date_precision": "day",
   "category": "vlogs",
   "tags": []
  },
@@ -9360,6 +10421,15 @@
   "tags": []
  },
  {
+  "video_id": "YQKW_Us3FXA",
+  "title": "Cold Denver Sunset Session on the Endless Arc frames",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2023-02-16",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "Kzt67Jr0jV8",
   "title": "Richie Eisler Taking 6 Days To get 1 Clip",
   "channel": "Jump Street Podcast",
@@ -9432,6 +10502,15 @@
   "tags": []
  },
  {
+  "video_id": "9W8yjgn2eSU",
+  "title": "Snowy ride to the lake",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2023-01-29",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "BMRdmyRqyOc",
   "title": "Austin's Dream Skate Comes To Life!",
   "channel": "Jump Street Podcast",
@@ -9465,6 +10544,15 @@
   "channel_handle": "@JanWelch",
   "published": "2023-01-16",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "oNdZ3aCYy6Q",
+  "title": "Amazing skate spots in Denver’s LoHi neighborhood - solo wizard skating adventure",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2023-01-16",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -9520,6 +10608,20 @@
   "published": "2023-01-04",
   "category": "vlogs",
   "tags": []
+ },
+ {
+  "category": "movies",
+  "channel": "USD Skates",
+  "channel_handle": "@usdskatesofficial",
+  "date_approx": true,
+  "published": "2023-01-03",
+  "tags": [
+   "street"
+  ],
+  "title": "USD Coup De Tat (2000) by Joe Navran - Full Video (Official)",
+  "video_id": "B2ocu12KnQg",
+  "original_date": "2000-01-01",
+  "original_date_precision": "year"
  },
  {
   "video_id": "DyipXFg-ZOs",
@@ -9771,6 +10873,15 @@
   "channel_handle": "@wheelsceneblading",
   "published": "2022-11-14",
   "category": "podcasts",
+  "tags": []
+ },
+ {
+  "video_id": "EZqBEpTghok",
+  "title": "Swivel Council | Edit 2 (Wizard Skating)",
+  "channel": "Nick Gigg",
+  "channel_handle": "@NicholasGauge",
+  "published": "2022-11-14",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -10253,6 +11364,15 @@
   "tags": []
  },
  {
+  "video_id": "oD4R2XA0gR8",
+  "title": "Field Report 003",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2022-06-20",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "Af42_Sc7Jz8",
   "title": "Faction Tactical v1 with Kizer Element 90 frames // Inline Skating",
   "channel": "Back to Blading",
@@ -10334,6 +11454,15 @@
   "tags": []
  },
  {
+  "video_id": "G3Fujj6GoMY",
+  "title": "Victoria Field Trip - Leon Basin and Stuart Brattey",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2022-06-03",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "6LJdUYCZUjE",
   "title": "Sean Kelso Provoking Emotions Through Skate Clips And Editing",
   "channel": "Jump Street Podcast",
@@ -10397,6 +11526,15 @@
   "tags": []
  },
  {
+  "video_id": "UzymnumBJtA",
+  "title": "swivel council  ( wizard skating )",
+  "channel": "Matthew does stuff",
+  "channel_handle": "@Matthewdoesstuff",
+  "published": "2022-05-22",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "category": "movies",
   "channel": "TheBoatMag",
   "published": "2022-05-19",
@@ -10404,6 +11542,17 @@
   "title": "CrazyPills - The movie",
   "video_id": "KavVYr_4c-Y",
   "channel_handle": "@theboatmag"
+ },
+ {
+  "category": "movies",
+  "channel": "Ben",
+  "published": "2022-05-15",
+  "tags": [],
+  "title": "Hyphy - Full skate video",
+  "video_id": "TpOlv8faC3I",
+  "channel_handle": "@Ben-yr6zc",
+  "original_date": "2005-01-01",
+  "original_date_precision": "year"
  },
  {
   "video_id": "O6aDB8PG4VM",
@@ -10964,6 +12113,15 @@
   "tags": []
  },
  {
+  "video_id": "glaAT-gPLy4",
+  "title": "Wizard Advanced Frames - Leon Basin",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2022-02-01",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "2he0Tz3OLTA",
   "title": "Dominic Sagona’s Philosophy On Skating and Style",
   "channel": "Jump Street Podcast",
@@ -11096,6 +12254,15 @@
   "channel_handle": "@billstoppard",
   "published": "2021-12-29",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "jKNN4Vk_-7I",
+  "title": "2021 Rollerblading Compilation - June to December",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2021-12-29",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -12043,6 +13210,15 @@
   "channel_handle": "@powerslideinlineskates",
   "published": "2021-04-14",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "WCuDnST28Xo",
+  "title": "Rollerblading around the Denver Capitol",
+  "channel": "Billy Arlew",
+  "channel_handle": "@billyarlew",
+  "published": "2021-04-13",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -13702,6 +14878,17 @@
   "tags": []
  },
  {
+  "category": "movies",
+  "channel": "La Roulette",
+  "published": "2020-05-04",
+  "tags": [],
+  "title": "1 Point 2 Vue",
+  "video_id": "MPndwbUg4n0",
+  "channel_handle": "@laroulette2015",
+  "original_date": "2005-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "kZM1ERpGDLw",
   "title": "Lomax abroad - Jakarta Vlog",
   "channel": "USD Skates",
@@ -14467,6 +15654,15 @@
   "tags": []
  },
  {
+  "video_id": "rrOTT0HLH7g",
+  "title": "Progressive Rocker - Leon Basin",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2019-12-07",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "Gn69eEqSK8I",
   "title": "Sam's Russian Hospital Experience",
   "channel": "Jump Street Podcast",
@@ -14725,6 +15921,15 @@
   "channel_handle": "@backtoblading",
   "published": "2019-10-06",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "caRo71fUzf8",
+  "title": "Flow Skate like Fine Wine 🍷",
+  "channel": "Flow Skate",
+  "channel_handle": "@FlowSkate",
+  "published": "2019-10-05",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -15214,6 +16419,33 @@
   "tags": []
  },
  {
+  "video_id": "a_Nsd3z3Euc",
+  "title": "Skate Moves X",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2019-07-10",
+  "category": "wizard",
+  "tags": []
+ },
+ {
+  "video_id": "LCxz-OtyxBE",
+  "title": "Skate Moves Pt. 5",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2019-07-10",
+  "category": "wizard",
+  "tags": []
+ },
+ {
+  "video_id": "GpMgPui1YeQ",
+  "title": "Skate Moves Pt. 4",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2019-07-10",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "mlNczeiKJlI",
   "title": "Getting Outside Sponsors",
   "channel": "Jump Street Podcast",
@@ -15374,6 +16606,28 @@
   "published": "2019-06-08",
   "category": "vlogs",
   "tags": []
+ },
+ {
+  "video_id": "UUb847Z2SCI",
+  "title": "The Wizard of Wall Street - Leon Basin",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2019-06-08",
+  "category": "wizard",
+  "tags": [],
+  "original_date": "2015-12-01",
+  "original_date_precision": "month"
+ },
+ {
+  "video_id": "L8EBzLYuzJs",
+  "title": "The Church of Leon - Leon Basin",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2019-06-08",
+  "category": "wizard",
+  "tags": [],
+  "original_date": "2017-10-01",
+  "original_date_precision": "month"
  },
  {
   "video_id": "4A-a_SjO5Yw",
@@ -16186,12 +17440,43 @@
   "tags": []
  },
  {
+  "category": "movies",
+  "channel": "Thisissoul",
+  "channel_handle": "@thisissoul",
+  "published": "2019-03-06",
+  "tags": [
+   "street"
+  ],
+  "title": "Baking Cookies VHS - Angry Youth Cinema - Aggressive Inline Skating",
+  "video_id": "OKE7DcNzIsI",
+  "original_date": "1995-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "dwAEnhaTsBk",
   "title": "Yellow Balance Frames! // Aggressive Inline Skating",
   "channel": "Back to Blading",
   "channel_handle": "@backtoblading",
   "published": "2019-03-03",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "H0E6pJ13RnM",
+  "title": "DISEMBARK",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2019-03-01",
+  "category": "wizard",
+  "tags": []
+ },
+ {
+  "video_id": "FrgewDsN2xk",
+  "title": "DISEMPARK",
+  "channel": "Wizard Skates",
+  "channel_handle": "@wizardskating",
+  "published": "2019-03-01",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -18301,6 +19586,15 @@
   "tags": []
  },
  {
+  "video_id": "FUz4hpBPeKI",
+  "title": "BIG WHEELS 5",
+  "channel": "Mushroom Blading",
+  "channel_handle": "@MushroomBlading",
+  "published": "2017-07-09",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "tI16MaGfnIk",
   "title": "Leon Basin & Bill Stoppard RED July 7",
   "channel": "Bill Stoppard",
@@ -18967,6 +20261,15 @@
   "tags": []
  },
  {
+  "video_id": "oYVkrYj4J88",
+  "title": "MOON WIZARD",
+  "channel": "Erik Burrow",
+  "channel_handle": "@ABEC100s",
+  "published": "2016-12-17",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "_r_h5GVesOc",
   "title": "DONATING TO A PET SHELTER AND INLINE SKATE EVENT IN CAPE TOWN // VLOG6",
   "channel": "Ricardo Lino",
@@ -19462,6 +20765,15 @@
   "tags": []
  },
  {
+  "video_id": "MABeW1MwMDg",
+  "title": "SUCKITBIGWHEELS - Mushroom Blading",
+  "channel": "Mushroom Blading",
+  "channel_handle": "@MushroomBlading",
+  "published": "2015-09-20",
+  "category": "wizard",
+  "tags": []
+ },
+ {
   "video_id": "1vRtMvMD40c",
   "title": "Freeskate in Los Angeles 80mm Episode 3",
   "channel": "Rollerblade",
@@ -19477,6 +20789,24 @@
   "channel_handle": "@authenticrollerblade",
   "published": "2015-06-26",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "BFGX8O7mfM4",
+  "title": "Todd McInerney - Best of Wizard Frame Testing (2014 - 2015)",
+  "channel": "Mushroom Blading",
+  "channel_handle": "@MushroomBlading",
+  "published": "2015-05-24",
+  "category": "wizard",
+  "tags": []
+ },
+ {
+  "video_id": "H_GQwrvRYUs",
+  "title": "Joey McGarry - Best of Wizard Frame Testing (2014)",
+  "channel": "Mushroom Blading",
+  "channel_handle": "@MushroomBlading",
+  "published": "2015-04-26",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -19504,6 +20834,15 @@
   "channel_handle": "@authenticrollerblade",
   "published": "2014-10-15",
   "category": "vlogs",
+  "tags": []
+ },
+ {
+  "video_id": "gRyxrkr7HUw",
+  "title": "BIG WHEELS 2",
+  "channel": "Mushroom Blading",
+  "channel_handle": "@MushroomBlading",
+  "published": "2014-10-10",
+  "category": "wizard",
   "tags": []
  },
  {
@@ -19596,6 +20935,17 @@
   "video_id": "ntvx6WC6Ji0"
  },
  {
+  "video_id": "gODY5VpvDu8",
+  "title": "BIG WHEELS",
+  "channel": "Mushroom Blading",
+  "channel_handle": "@MushroomBlading",
+  "published": "2014-02-09",
+  "category": "wizard",
+  "tags": [],
+  "original_date": "2013-01-01",
+  "original_date_precision": "year"
+ },
+ {
   "video_id": "AbOa87R66Ok",
   "title": "Rollerblade® team weekend Prague 2013",
   "channel": "Rollerblade",
@@ -19677,61 +21027,6 @@
   "tags": []
  },
  {
-  "category": "aggressive",
-  "channel": "Premium Rolling",
-  "published": "2026-02-23",
-  "tags": [],
-  "title": "Sixwonsix Blood Pride & True - Leftovers",
-  "video_id": "7kC-XVwTcKg",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2008-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2025-04-21",
-  "tags": [],
-  "title": "Solar - Full movie HD",
-  "video_id": "Kyrjakl-1X8",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2008-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2025-04-07",
-  "tags": [],
-  "title": "We Are Valo 3 - Full movie HD",
-  "video_id": "IfCI5KMdQc0",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2008-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2024-05-10",
-  "tags": [],
-  "title": "Chris Farmer - Through the looking glass - Full movie HD",
-  "video_id": "aQW3yrBTi8A",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2008-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2024-02-10",
-  "tags": [],
-  "title": "4x4 Drip drop - Full movie HD",
-  "video_id": "0-lsaQcLJRQ",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2008-01-01",
-  "original_date_precision": "year"
- },
- {
   "video_id": "BU1PZhLFxTU",
   "title": "JWT roadtrip 2007",
   "channel": "Sven Boekhorst",
@@ -19739,347 +21034,6 @@
   "published": "2007-05-23",
   "category": "vlogs",
   "tags": []
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2026-11-09",
-  "tags": [],
-  "title": "Hey Dude Video Magazine Vol 2 - Full movie HD",
-  "video_id": "eiDZ8eQKdaE",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2007-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2025-07-28",
-  "tags": [],
-  "title": "Hyphy 3 - Full movie HD",
-  "video_id": "uST9K6Me__Y",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2007-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "aggressive",
-  "channel": "Hedonskate",
-  "published": "2026-11-02",
-  "tags": [],
-  "title": "Old but Gold: Trash PARK (New Rokoko DVD Bonus)",
-  "video_id": "_pw2ORODHmg",
-  "channel_handle": "@hedonskate",
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2026-11-02",
-  "tags": [],
-  "title": "Hey Dude Video Magazine Vol 1 - Full movie HD",
-  "video_id": "KrQ-9SgKc9k",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2025-07-21",
-  "tags": [],
-  "title": "Hyphy 2 - Full movie HD",
-  "video_id": "NSL7Z16US-M",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2024-03-08",
-  "tags": [],
-  "title": "Clip 3 - Full movie",
-  "video_id": "H65MChTZZqA",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "8SwS8fzGC6g",
-  "title": "Outro Credits - RBISF (2006)",
-  "channel": "ROLLERBLADING IS STILL FUN",
-  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
-  "published": "2023-09-28",
-  "category": "aggressive",
-  "tags": [],
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "JTt4-WeMedA",
-  "title": "Allen Skatepark - RBISF (2006)",
-  "channel": "ROLLERBLADING IS STILL FUN",
-  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
-  "published": "2023-09-28",
-  "category": "aggressive",
-  "tags": [],
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "7p1JM2lcS5k",
-  "title": "Fall Section - RBISF (2006)",
-  "channel": "ROLLERBLADING IS STILL FUN",
-  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
-  "published": "2023-09-28",
-  "category": "aggressive",
-  "tags": [],
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "wUYEKaM8_Do",
-  "title": "John Sullivan - RBISF (2006)",
-  "channel": "ROLLERBLADING IS STILL FUN",
-  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
-  "published": "2023-09-15",
-  "category": "aggressive",
-  "tags": [],
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "hTM2D7dtvHo",
-  "title": "Micah Simmang - RBISF (2006)",
-  "channel": "ROLLERBLADING IS STILL FUN",
-  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
-  "published": "2023-09-15",
-  "category": "aggressive",
-  "tags": [],
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "yxyNxSgkwU4",
-  "title": "Montage 2 - RBISF (2006)",
-  "channel": "ROLLERBLADING IS STILL FUN",
-  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
-  "published": "2023-09-15",
-  "category": "aggressive",
-  "tags": [],
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "yOnnqEC5_BA",
-  "title": "Perry Moseley - RBISF (2006)",
-  "channel": "ROLLERBLADING IS STILL FUN",
-  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
-  "published": "2023-09-15",
-  "category": "aggressive",
-  "tags": [],
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "05Y8WH4hI-g",
-  "title": "Josh Glowicki - RBISF (2006)",
-  "channel": "ROLLERBLADING IS STILL FUN",
-  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
-  "published": "2023-09-15",
-  "category": "aggressive",
-  "tags": [],
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "b3ebX_CX6G4",
-  "title": "Fritz Peitzner - RBISF (2006)",
-  "channel": "ROLLERBLADING IS STILL FUN",
-  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
-  "published": "2023-09-15",
-  "category": "aggressive",
-  "tags": [],
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "lqo6ml8zPJY",
-  "title": "RBISF INTRO (2006)",
-  "channel": "ROLLERBLADING IS STILL FUN",
-  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
-  "published": "2023-09-15",
-  "category": "aggressive",
-  "tags": [],
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "P6aFBp-zQ1Y",
-  "title": "Montage 1 - RBISF (2006)",
-  "channel": "ROLLERBLADING IS STILL FUN",
-  "channel_handle": "@ROLLERBLADINGISSTILLFUN",
-  "published": "2023-09-15",
-  "category": "aggressive",
-  "tags": [],
-  "original_date": "2006-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "La Roulette",
-  "published": "2020-05-04",
-  "tags": [],
-  "title": "1 Point 2 Vue",
-  "video_id": "MPndwbUg4n0",
-  "channel_handle": "@laroulette2015",
-  "original_date": "2005-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2026-03-02",
-  "tags": [],
-  "title": "Adapt Stolen Moments - Full movie HD",
-  "video_id": "mEfoA0wGbWA",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2005-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Putfile",
-  "published": "2024-12-27",
-  "tags": [],
-  "title": "Black Market (2005) HQ",
-  "video_id": "wHSVbaEOBcQ",
-  "channel_handle": "@PutfileRollerblading",
-  "original_date": "2005-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2024-10-14",
-  "tags": [],
-  "title": "Roces Face the Music - Full movie HD",
-  "video_id": "WJC23EerDds",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2005-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Ben",
-  "published": "2022-05-15",
-  "tags": [],
-  "title": "Hyphy - Full skate video",
-  "video_id": "TpOlv8faC3I",
-  "channel_handle": "@Ben-yr6zc",
-  "original_date": "2005-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2026-11-16",
-  "tags": [],
-  "title": "This is Salomon - Full movie HD",
-  "video_id": "GQWIz8iqBI8",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2004-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2026-10-26",
-  "tags": [],
-  "title": "Forever now - Full movie HD",
-  "video_id": "3Wu3yX8htqc",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2004-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2025-09-15",
-  "tags": [],
-  "title": "The Big Break - Full movie HD",
-  "video_id": "XwHRUBpoEww",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2004-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2025-09-08",
-  "tags": [],
-  "title": "Démodé - Full movie HD",
-  "video_id": "XDZqambMMKs",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2004-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Putfile",
-  "published": "2024-12-18",
-  "tags": [],
-  "title": "We Are Valo (2005)",
-  "video_id": "6d95mTw9j70",
-  "channel_handle": "@PutfileRollerblading",
-  "original_date": "2004-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2024-11-11",
-  "tags": [],
-  "title": "Cirque Duh Sol Eh ? - Full movie + Bonus",
-  "video_id": "m-kQVTW_zOo",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2004-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "La Roulette",
-  "published": "2023-10-04",
-  "tags": [],
-  "title": "FISE 2003",
-  "video_id": "1IZvB-p-0X0",
-  "channel_handle": "@laroulette2015",
-  "original_date": "2003-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2025-01-27",
-  "tags": [],
-  "title": "Life + 4 - Full movie",
-  "video_id": "ts2lJDgf9UQ",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2003-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2024-11-04",
-  "tags": [],
-  "title": "VideoGroove VG22 Coast to Coast - Full movie HD",
-  "video_id": "ym-RU702-fY",
-  "channel_handle": "@premiumrolling",
-  "original_date": "2003-01-01",
-  "original_date_precision": "year"
  },
  {
   "category": "movies",
@@ -20095,17 +21049,6 @@
  {
   "category": "movies",
   "channel": "La Roulette",
-  "published": "2024-05-28",
-  "tags": [],
-  "title": "La Passion - Colorvideo",
-  "video_id": "ib1udMZo2Cc",
-  "channel_handle": "@laroulette2015",
-  "original_date": "2001-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "La Roulette",
   "published": "",
   "tags": [],
   "title": "ATMOSPHERE - RASCA PROD 2001",
@@ -20113,1920 +21056,5 @@
   "channel_handle": "@laroulette2015",
   "original_date": "2001-01-01",
   "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "USD Skates",
-  "channel_handle": "@usdskatesofficial",
-  "date_approx": true,
-  "published": "2023-01-03",
-  "tags": [
-   "street"
-  ],
-  "title": "USD Coup De Tat (2000) by Joe Navran - Full Video (Official)",
-  "video_id": "B2ocu12KnQg",
-  "original_date": "2000-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2024-12-02",
-  "tags": [],
-  "title": "Senate Day of the Rope - Full movie",
-  "video_id": "gff7Z1AirbI",
-  "channel_handle": "@premiumrolling",
-  "original_date": "1998-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Premium Rolling",
-  "published": "2026-07-20",
-  "tags": [],
-  "title": "Quest for the Holy Rail - Full movie",
-  "video_id": "O2PsGCblUE4",
-  "channel_handle": "@premiumrolling",
-  "original_date": "1996-01-01",
-  "original_date_precision": "year"
- },
- {
-  "category": "movies",
-  "channel": "Thisissoul",
-  "channel_handle": "@thisissoul",
-  "published": "2019-03-06",
-  "tags": [
-   "street"
-  ],
-  "title": "Baking Cookies VHS - Angry Youth Cinema - Aggressive Inline Skating",
-  "video_id": "OKE7DcNzIsI",
-  "original_date": "1995-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "CA0nD-EPtpw",
-  "title": "1994 NISS Episode 1 || Taco Bell National Inline Skate Series || Pacific Palisades, CA",
-  "channel": "NISSTV",
-  "channel_handle": "@NissTV8",
-  "published": "2025-06-02",
-  "category": "contest",
-  "tags": [],
-  "original_date": "1994-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "HkuS_Mwq1gA",
-  "title": "1994 NISS Taco Bell National In Line Skate Series Show #2 Venice Beach, CA ESPN 2",
-  "channel": "NISSTV",
-  "channel_handle": "@NissTV8",
-  "published": "2025-07-19",
-  "category": "contest",
-  "tags": [],
-  "original_date": "1994-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "UUb847Z2SCI",
-  "title": "The Wizard of Wall Street - Leon Basin",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2019-06-08",
-  "category": "wizard",
-  "tags": [],
-  "original_date": "2015-12-01",
-  "original_date_precision": "month"
- },
- {
-  "video_id": "L8EBzLYuzJs",
-  "title": "The Church of Leon - Leon Basin",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2019-06-08",
-  "category": "wizard",
-  "tags": [],
-  "original_date": "2017-10-01",
-  "original_date_precision": "month"
- },
- {
-  "video_id": "I7DOKUvOv-k",
-  "title": "Field Report 011",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2025-12-30",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "aPHOSxR45PI",
-  "title": "Field Report 010",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2025-11-03",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "z8nkmYSbCMo",
-  "title": "Field Report 008",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2024-11-30",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Vn5NhRQzY28",
-  "title": "Field Report 006",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2023-09-27",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "uy3J5Oc0NOg",
-  "title": "Field Report 005",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2023-09-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "oD4R2XA0gR8",
-  "title": "Field Report 003",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2022-06-20",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "3roQMpYeUrY",
-  "title": "VISIONBOX | Frames",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2026-01-07",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "mySUI1-39fU",
-  "title": "VISIONBOX | Space",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2025-08-16",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "F0MTUoB3Lvg",
-  "title": "VISIONBOX | Tricks",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2025-06-20",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "rI-yxa9-hF4",
-  "title": "VISIONBOX | Flowers",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2025-05-06",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "TsV9jXLSYFg",
-  "title": "VISIONBOX | The Gazelle",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2025-04-04",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "wvbMdPITmMw",
-  "title": "VISIONBOX | Pilot",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2025-03-26",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "G3Fujj6GoMY",
-  "title": "Victoria Field Trip - Leon Basin and Stuart Brattey",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2022-06-03",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "guQ_iIGByyI",
-  "title": "High Standards - Leon Basin",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2025-10-17",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "rrOTT0HLH7g",
-  "title": "Progressive Rocker - Leon Basin",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2019-12-07",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "glaAT-gPLy4",
-  "title": "Wizard Advanced Frames - Leon Basin",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2022-02-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "a_Nsd3z3Euc",
-  "title": "Skate Moves X",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2019-07-10",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "LCxz-OtyxBE",
-  "title": "Skate Moves Pt. 5",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2019-07-10",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "GpMgPui1YeQ",
-  "title": "Skate Moves Pt. 4",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2019-07-10",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "H0E6pJ13RnM",
-  "title": "DISEMBARK",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2019-03-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "FrgewDsN2xk",
-  "title": "DISEMPARK",
-  "channel": "Wizard Skates",
-  "channel_handle": "@wizardskating",
-  "published": "2019-03-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "gODY5VpvDu8",
-  "title": "BIG WHEELS",
-  "channel": "Mushroom Blading",
-  "channel_handle": "@MushroomBlading",
-  "published": "2014-02-09",
-  "category": "wizard",
-  "tags": [],
-  "original_date": "2013-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "gRyxrkr7HUw",
-  "title": "BIG WHEELS 2",
-  "channel": "Mushroom Blading",
-  "channel_handle": "@MushroomBlading",
-  "published": "2014-10-10",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "FUz4hpBPeKI",
-  "title": "BIG WHEELS 5",
-  "channel": "Mushroom Blading",
-  "channel_handle": "@MushroomBlading",
-  "published": "2017-07-09",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "hmv4td7Txjc",
-  "title": "Joey McGarry - Best of Wizard Frame Testing (2014 - 2015)",
-  "channel": "Mushroom Blading",
-  "channel_handle": "@MushroomBlading",
-  "published": "2026-02-06",
-  "category": "wizard",
-  "tags": [],
-  "original_date": "2015-01-01",
-  "original_date_precision": "year"
- },
- {
-  "video_id": "BFGX8O7mfM4",
-  "title": "Todd McInerney - Best of Wizard Frame Testing (2014 - 2015)",
-  "channel": "Mushroom Blading",
-  "channel_handle": "@MushroomBlading",
-  "published": "2015-05-24",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "H_GQwrvRYUs",
-  "title": "Joey McGarry - Best of Wizard Frame Testing (2014)",
-  "channel": "Mushroom Blading",
-  "channel_handle": "@MushroomBlading",
-  "published": "2015-04-26",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "MABeW1MwMDg",
-  "title": "SUCKITBIGWHEELS - Mushroom Blading",
-  "channel": "Mushroom Blading",
-  "channel_handle": "@MushroomBlading",
-  "published": "2015-09-20",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "5LGe1p9dmmo",
-  "title": "Swivel Edit 5",
-  "channel": "InWheelLife",
-  "channel_handle": "@inwheellife",
-  "published": "2025-04-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "G5XeTcNv6jE",
-  "title": "SWIVEL EDIT 4",
-  "channel": "InWheelLife",
-  "channel_handle": "@inwheellife",
-  "published": "2024-06-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "EZqBEpTghok",
-  "title": "Swivel Council | Edit 2 (Wizard Skating)",
-  "channel": "Nick Gigg",
-  "channel_handle": "@NicholasGauge",
-  "published": "2022-11-14",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "UzymnumBJtA",
-  "title": "swivel council  ( wizard skating )",
-  "channel": "Matthew does stuff",
-  "channel_handle": "@Matthewdoesstuff",
-  "published": "2022-05-22",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "oYVkrYj4J88",
-  "title": "MOON WIZARD",
-  "channel": "Erik Burrow",
-  "channel_handle": "@ABEC100s",
-  "published": "2016-12-17",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Up6o4rDmgMU",
-  "title": "Flatland Practice 143 - Adapt with flat 4x72",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-11-18",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "kMqwMYuVT3g",
-  "title": "SWIVEL EDIT 6",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-11-13",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "jirVMdF1VCE",
-  "title": "Flatland Practice 142 - Genesis + Adapt + Arc",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-10-28",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "SO-oElJJdvg",
-  "title": "Flatland Practice 141 - Salomon SmartSkate Chill LX first sessions",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-10-19",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "vCxRMkfn8PE",
-  "title": "RADISH",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-10-04",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "ONAun3rmJsU",
-  "title": "Flatland Practice 140 - mega frames with adapts",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-09-16",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "x1Z57BovAqc",
-  "title": "CORT 2026 - 7 skateparks in 4 days",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-08-17",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "yv0QUPSk6nE",
-  "title": "Flatland Practice 139 - Micro moves on Doops",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-07-29",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "-4lru7_YU_c",
-  "title": "Flatland Practice 138 - Big Space Flow on Doops",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-07-15",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "y51RkmkSb7U",
-  "title": "Flatland Practice 137 - new spot + slalom frames!",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-07-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "OQm2d3DjGZw",
-  "title": "Flatland Practice 136 - Doop + Arc",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-06-27",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "ROibfhJOADc",
-  "title": "Flatland Practice 135 - mini skatepark line and a bunch of fakie 360 reps",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-06-24",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "TJ_HJd3mwtY",
-  "title": "Miles from Nowhere",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-06-09",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "McVwJGls0y8",
-  "title": "Flatland Practice 134 - reps on Doops",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-06-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "yVrotQPgFZo",
-  "title": "Flatland Practice 133 - still glowing from re:Turn",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-05-29",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "5suuq4EU4Ws",
-  "title": "Flatland Practice 132 - crazy slalom shadow setup",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-05-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Mwl7A66QLgU",
-  "title": "Flatland Practice 131 - trying the same trick 66 times",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-04-30",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "mcG4btTuxEw",
-  "title": "Flatland Practice 130 - Flow and reps on Doop slalom",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-04-02",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "ABMt0AyuvPo",
-  "title": "Flatland Practice 129 - Insane rocker = slalom inspiration",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-03-31",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Zrc5dgdpLTA",
-  "title": "Flatland Practice 128 - Eating an entire apple while flow skating",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-03-27",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Zrb4kYh5pyQ",
-  "title": "Flatland Practice 127 - Slalom Doops",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-03-24",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "KyfKeCSZGF0",
-  "title": "Flatland Practice 126 - 37 reps on mega frames",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-03-09",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "gYjq1C3nBMU",
-  "title": "Flatland Practice 125 - Doop Swivels on polished concrete",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-02-17",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "mXVI-5xu6U0",
-  "title": "Flatland Practice 124 - Adapt + 6 wheel Roka frames",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-02-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "BSM8UoRIo2U",
-  "title": "Flatland Practice 123 - working 2 tricks in a cardigan",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-02-03",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Z9GCneMFLlk",
-  "title": "Wizard skating handplant research",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-01-16",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "oUW8LR8dKIE",
-  "title": "Flatland Practice 121 - trying Mad frames/wheels",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-01-05",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "s9tA_c9maNI",
-  "title": "Epic Roller Dance Battle in an Abandoned Warehouse",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-12-31",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "bILYXpkcxXA",
-  "title": "Flatland Practice 120 - Depth of movement",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-12-26",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "nqmsZxISGRU",
-  "title": "Flatland Practice 119 - 3 experiments",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-12-26",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "IAV6p0HCYKs",
-  "title": "Flatland Practice 118 - Dancing to Joji",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-12-09",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "8JAWotCejR4",
-  "title": "Flatland Practice 117 - Big rooftop session with the boys",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-12-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "TSrbFQCgOKY",
-  "title": "Flatland Practice 64 - 💪 Session with Chris",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-12-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "C3b0LBzse_s",
-  "title": "Wintry park skating on the K2 Grid",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-11-22",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "K8hSDT9dADQ",
-  "title": "TOEJAM - Paresthesia",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-11-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "ttz-em_Ua3Q",
-  "title": "Flatland Practice 114 - L8 nite sesh with Chris",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-10-11",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "pgAs-lsjkM0",
-  "title": "Flatland Practice 112 - Adapt + 80mm = flow machines",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-10-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "nR--9THO1rY",
-  "title": "Working 2 trick combos on aggressive skates",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-09-20",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "hS4TwbtlBaU",
-  "title": "Flatland Practice 111 - Open flow and 37 tries of a new combo",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-09-16",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "cOn0AepU4Us",
-  "title": "Flatland Practic 110 - Adapt + ONE 2nd round",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-09-11",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "t_Vn1JvY1Lc",
-  "title": "Flatland Practice 109 - K2’s & Sleuth Pants 🎿",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-09-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "R46_j1ZeQU0",
-  "title": "Flatland Practice 108 - Adapt + ONE + fancy camcorder",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-09-05",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "km2s5yfrrX4",
-  "title": "High speed tricks in new carbon skates",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-08-26",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Gzee2rvFirU",
-  "title": "Flatland Practice 107 - Base High + Arc",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-08-17",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "7fdYRHm_1JA",
-  "title": "Flatland Practice 106 - Adapt + 6 wheel experiment",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-08-15",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "YCxZ5qJuYiE",
-  "title": "Flatland Practice 104 - Adapts + Endless 100 Ultra",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-08-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "raSBGwUn988",
-  "title": "Flatland Practice 103 - Dancing my heart out",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-07-30",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "hgwFNCl13Ds",
-  "title": "Flatland Practice 102 - Adapt + Arc is my fave",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-07-28",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "P50eF8Lk-xQ",
-  "title": "Flatland Practice 101 - new custom insoles in the Adapts",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-07-22",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "E5sG_IhwRxU",
-  "title": "Flatland Practice 100 - Adapt + Arc full sesh",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-07-14",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "DYZgAiEXuHc",
-  "title": "Re:Turn Berlin 2025 Re:Cap",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-06-25",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Hug_4iuS8r8",
-  "title": "Flatland Practice 97 - Posture mindfulness",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-06-17",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "F9Ai4ASrHe4",
-  "title": "Flatland Practice 96 - Forbidden zone",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-06-16",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "un9X8pKycLg",
-  "title": "Flatland Practice 95 - Adapt & Endless Ultra 90 🤌",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-06-15",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "z2EWcSb3VPQ",
-  "title": "TOEJAM",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-06-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "zRQIlItHzvQ",
-  "title": "Flatland Practice 93 - Testing the MAD skating 100/80",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-06-06",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "mBTcrYz_XVA",
-  "title": "An evening in Berlin",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-05-27",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "3qAtbW8p91U",
-  "title": "Flatland Practice 92 - Adapt + Arc 😍",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-05-03",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "uRBd6xPE57w",
-  "title": "Flatland Practice 91 - New Symetrics 5-wheel setup",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-05-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Z-9AmCAdOKg",
-  "title": "Flatland Practice 89 - Middle of 16th St.",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-04-13",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "aLHMS4fCtO4",
-  "title": "Mile High Swively Boppers: 2024 Sessions",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-04-11",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "gDz_aotqoFg",
-  "title": "Flatland Practice 88 - downtown on advanced frames",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-04-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "u-0uLzntKTw",
-  "title": "Pontifiskating Vol. 1 - My new Wizard Advanced 100/80",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-04-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "V5H1f921NZo",
-  "title": "Flatland Practice 87 - Confluence park sunset sesh",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-03-15",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "6iYxnZd_JgY",
-  "title": "Flatland Practice 86 - L8 nite lion to 360 attempts",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-03-14",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "ZLiG1MNKV6Q",
-  "title": "Flatland Practice 85 - cold afternoon on Endless 90 Ultra",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-03-05",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "1WM3tB7eE4E",
-  "title": "Flatland Practice 84 - ONE Skating frames with new wheels",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-02-22",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "rz909IpHqS4",
-  "title": "Flatland Practice 83 - another day another doop sesh",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-02-09",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "lA2suoFvhNc",
-  "title": "Flatland Practice 82 - shadow cuffs on Doops!",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-02-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "tFuToEI0x_0",
-  "title": "Flatland Practice 81 - flowy doop session",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-02-06",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "3tiuNZ-WIaA",
-  "title": "Flatland Practice 80 - new RiNo spot",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-02-03",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "o0vKVVf6ELE",
-  "title": "Flatland Practice 79 - More Doop + Endless dancing",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-01-29",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "nyPkLi-jZf8",
-  "title": "Flatland Practice 78 - Powerslide Doop with Endless 90’s",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-01-27",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "OydFb9Vtkac",
-  "title": "Flatland Practice 76 - 4x80 flat 😅",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-01-16",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Qm5fetO7hqo",
-  "title": "Flatland Practice 75 - L8 nite sub-freezing flow skating",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-01-15",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "tAA_z07XOAM",
-  "title": "Flatland Practice 74 - Open Lion reps on Roka 90/72",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-01-15",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "dDvCVFUiJkI",
-  "title": "Swively Bop Sesh 13 - LoHi V3",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-01-10",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "cOnWaOeqVF4",
-  "title": "Flatland Practice 73 - 183 reps underground",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-01-07",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "bc6cxOaZGRw",
-  "title": "Flatland Practice 72 - 100 vs. 110 Sesh with Aaron",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-01-02",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "mEKsZPHEBZk",
-  "title": "Flatland Practice 70 - Reps on Arcs",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-01-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "knrjtA0x_gg",
-  "title": "Flatland Practice 69 - Endless UFS90 Ultra",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-12-30",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "p6omNaZPmgQ",
-  "title": "Flatland Practice 68 - cruising campus on new frames",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-12-29",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "sU3QubD0RyQ",
-  "title": "Flatland Practice 67 - Xmas eve on 110’s",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-12-25",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "0KFOYZe_Foo",
-  "title": "Flatland Practice 66 - Dojo Doodles",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-12-10",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "386msj101e8",
-  "title": "Flatland Practice 65 - Garage sesh with a view",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-11-19",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "OBD2aY4nirA",
-  "title": "Swively Bop Sesh 12 - campus lilypads",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-09-13",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "5zYJOzl64qU",
-  "title": "Flatland Practice 63 - Actual first time on Arc + Grid",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-09-10",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "2yPnbhfwI1g",
-  "title": "Flatland Practice 62 - L8 nite on K2 Grid / Endless Arc",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-09-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "2Yx4B9Xab6k",
-  "title": "L8 Nite Blading Adventure on K2’s",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-08-23",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "OCJAvW9KQWc",
-  "title": "CORT 2024",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-08-06",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "I5UDc8KQoJg",
-  "title": "Finding Flow on K2 Grid boots with Endless 90’s",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-08-02",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Gdk5BGU6uiM",
-  "title": "Flatland Practice 61 - 4 high energy tricks, 90 reps",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-07-27",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "t3qzdB15lxs",
-  "title": "Swively Bop Sesh 11 - Regis University @ Night",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-07-21",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "yAckeLxoUqE",
-  "title": "Flatland Practice 60 - Reps on a few tricks",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-07-09",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "zEKBDfJTUF8",
-  "title": "Flatland Practice 59 - Big wheel shredding",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-07-05",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "xbvoD3Ml2n0",
-  "title": "Swively Bop Sesh 10 - East side street, park, flat",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-07-01",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "p1x8h9q2ZWE",
-  "title": "Flatland Practice 58 - New Move! Sliding S lion",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-06-19",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "nyrZc9G3WDI",
-  "title": "Flatland Practice 57 - surprise sunset sesh with  Brock!",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-06-18",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "f8uI3TFLU_g",
-  "title": "Swively Bop Sesh 9 - Campus bops with special guests",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-06-04",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "3lBLY6JA-yE",
-  "title": "Flatland Practice 56 - Narrating my Session on Endless UFS 80",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-05-13",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "xUWUoJoybV8",
-  "title": "Swively Bop Sesh 8 - LoHi Spots V2",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-05-03",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "ED1J3X_K9Pc",
-  "title": "Flatland Practice 55 - Reps with Brooks",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-04-24",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "iCz8OVDTPpA",
-  "title": "Come skate Downtown Denver with me and 40 friends",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-04-18",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "1njVBeDvjt4",
-  "title": "Swively Bop Sesh 7 - Campus Courtyard",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-04-16",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "TS9b7zUQsUs",
-  "title": "Flatland Practice 54 - Fresh asphalt and fresh wheels",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-04-09",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "h8KuvRRhXd8",
-  "title": "Flatland Practice 53 - Experimental Roller Dance",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-04-06",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "TKdAUJr_yuo",
-  "title": "SF Trippin’",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-04-05",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "vCwWdydVCnM",
-  "title": "Swively Bop Sesh 6 - Auraria Campus Jubilee",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-03-18",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "j1Rlmn-PY4U",
-  "title": "Swively Bop Sesh 5 - New camcorder!! Maximum zoooommm",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-03-10",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "OWEcIzW0oA8",
-  "title": "Flatland Practice 52 - Stasis & Movement Attempts",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-02-26",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Pvd3cCMuLdA",
-  "title": "Flatland Practice 51 - a stall, static starts, and some flow",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-02-20",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "IRadTsUKKfI",
-  "title": "Flatland Practice 50 - Deep Lunges",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-02-17",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "0znMnG75KO8",
-  "title": "Flatland Practice 48 - L8 nite parking lot jamming",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-02-09",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "Zanbm0LUmEc",
-  "title": "Swively Bop Sesh 4 - Rockered Prophets at DU",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-01-31",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "8z9qc-Go6Es",
-  "title": "Flatland Practice 47 - Wizard Advanced 100/84",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-01-26",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "g7wSazUlb0Y",
-  "title": "Flatland Practice 46 - Dolores Park Emotional Flow Skate",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-01-21",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "irjGtHR0IEs",
-  "title": "Swively Bop Sesh 3 - Four-story underground garage",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-01-15",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "pAcjJoNYtq8",
-  "title": "Flatland Practice 45 - Happy New Year parking lot flow",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-01-02",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "bbfdJTnEnjk",
-  "title": "Flatland Practice 44 - Xmas sunset with fresh wizard liners",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-12-26",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "4QghVbpu4ZE",
-  "title": "Flatland Practice 43 - Freestyle and twizzles",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-12-23",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "MAueyga9f2A",
-  "title": "Flatland Practice 42 - Feeling the Flow on Arc ES",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-12-16",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "P8W4OyRxzB8",
-  "title": "Swively Bop Sesh 2 - LoHi Spot Tour",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-12-04",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "xiINp31c3HQ",
-  "title": "Swively Bop Sesh 1 - Hitting 5 Spots in Downtown Denver",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-11-27",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "MfKSwAlf9MM",
-  "title": "Flatland Practice 39 - Epic Downtown Denver View",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-11-22",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "a9bFnPZqKNU",
-  "title": "Flatland Practice 38 - Exploring on 6 wheels",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-11-21",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "JR_u9J9n4Jg",
-  "title": "Flatland Practice 38b - Just my favorite clips from the construction site",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-11-20",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "fhvo0zvstmU",
-  "title": "Wizard skating at the Louisville, CO skatepark and outdoor rink",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-11-11",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "zL0yGPBAD6A",
-  "title": "Flatland Practice 37 - Endless Arc pre- Livestream sesh",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-11-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "1a6kzLO2X1I",
-  "title": "Flatland Practice 36 - Improvised roller dance",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-10-31",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "vMAC_KV0QFA",
-  "title": "Flatland Practice 34 - 4x100 open flow",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-10-15",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "O4D_Oez7gqk",
-  "title": "Flatland Practice 33 - New 4x100 setup on a perfect court",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-10-09",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "8_8CBjS4n-w",
-  "title": "Flatland Practice 32 - more Roka prototype testing",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-09-25",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "-07vEITT1YI",
-  "title": "Flatland Practice 31 - Mega Frame Moonrise",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-08-30",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "vYNAVB5YovI",
-  "title": "Flatland Practice 30 - Mega Rocker with a view",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-08-23",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "WL3Up1S9sns",
-  "title": "Flatland Practice 29 - Downtown Denver Spots",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-08-23",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "MbJJing5DpY",
-  "title": "Flatland Practice 28 - Full Session on Mega Frames",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-08-21",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "YdiTv5I3GBo",
-  "title": "Flatland Practice 27 - Mega Rocker on Mega Frames",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-08-16",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "8GOl1-I0DZs",
-  "title": "Flatland Practice 26 - Parking Lot flow and 31 attempts",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-08-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "fZrcSNpqMUw",
-  "title": "Flatland Practice 24 - Fresh wheels on Monster Frames",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-08-03",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "p2baFh2BlTc",
-  "title": "Swivels and Compressions",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-07-22",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "7la-X8uUYzo",
-  "title": "Swivel Council Edit #3",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-06-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "PuCjHxup0Rk",
-  "title": "Flatland Practice 22 - Open court flow on Endless Arc",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-05-08",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "byUAY5bNJmA",
-  "title": "Flatland Practice 21 - Fresh Wheels and Bearings on the Endless Arc",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-05-06",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "VNaRoeFy0zI",
-  "title": "Flatland Practice 20 - Small Space Flow",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-05-04",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "PKOeLXsqJZQ",
-  "title": "Flatland Practice 19 - Big wheels ASMR",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-04-24",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "vo9KQOXScMI",
-  "title": "Flatland Practice 18 - Improvised Interpretive Roller Dance",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-04-22",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "MUiWCNkPseg",
-  "title": "Flatland Practice 16 - High speed flow in wide open parking lots",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-04-09",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "4s7nCEkH3aQ",
-  "title": "Flatland Practice 15 - Vibing with my new AirPods in",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-04-04",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "A5LNGm8YwHI",
-  "title": "Flatland Practice 14 - Parking lot on the 110’s",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-03-29",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "666wkVof0uA",
-  "title": "Flatland Practice 13 - Big wheels in Skyline Park",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-03-25",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "l0JpyoyjG8s",
-  "title": "Flatland Practice 11 - First time on Endless 110’s",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-03-18",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "JJBbi2fy0Ls",
-  "title": "Flatland Practice 10 - First session in Micro Delta F slalom skates!",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-03-04",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "tldI6VZIXLw",
-  "title": "Flatland Practice 9 - Static starts, Mabrouk, Front closed gazelles",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-02-23",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "YQKW_Us3FXA",
-  "title": "Cold Denver Sunset Session on the Endless Arc frames",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-02-16",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "au_AkHAD-98",
-  "title": "Flatland Practice 8 - Chill Tennis Court Session",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-02-12",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "9W8yjgn2eSU",
-  "title": "Snowy ride to the lake",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-01-29",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "oNdZ3aCYy6Q",
-  "title": "Amazing skate spots in Denver’s LoHi neighborhood - solo wizard skating adventure",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-01-16",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "YzzyRmbztkk",
-  "title": "Flatland Practice 4 - Brand new Intuition Premium liners",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2023-01-12",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "jKNN4Vk_-7I",
-  "title": "2021 Rollerblading Compilation - June to December",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2021-12-29",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "WCuDnST28Xo",
-  "title": "Rollerblading around the Denver Capitol",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2021-04-13",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "6AyLv9Ou0-A",
-  "title": "Cruising with 40 skate friends in Central Park, CO",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-05-03",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "caRo71fUzf8",
-  "title": "Flow Skate like Fine Wine 🍷",
-  "channel": "Flow Skate",
-  "channel_handle": "@FlowSkate",
-  "published": "2019-10-05",
-  "category": "wizard",
-  "tags": []
- },
- {
-  "video_id": "__YLjfNn4Ak",
-  "title": "Swivel Council: Episode 6 re:Turn re:Cap with Colin",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2026-06-03",
-  "category": "podcasts",
-  "tags": []
- },
- {
-  "video_id": "eX6A8jBfVJ8",
-  "title": "Swivel Council: Episode 5 with Ryan Benner and Nathan Bentley",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-12-30",
-  "category": "podcasts",
-  "tags": []
- },
- {
-  "video_id": "_rbks3ajJh4",
-  "title": "Swivel Council: Episode 4 with Pietro and Dan",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-11-19",
-  "category": "podcasts",
-  "tags": []
- },
- {
-  "video_id": "zC2eiYgDEdE",
-  "title": "Swivel Council: Episode 3 with Nicola Torelli",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-10-25",
-  "category": "podcasts",
-  "tags": []
- },
- {
-  "video_id": "Ut-eMjMFMR4",
-  "title": "Swivel Council: Episode 2",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-10-04",
-  "category": "podcasts",
-  "tags": []
- },
- {
-  "video_id": "0vvf4EC340U",
-  "title": "Swivel Council: Episode 1",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2025-09-01",
-  "category": "podcasts",
-  "tags": []
- },
- {
-  "video_id": "6KBJvTshYKc",
-  "title": "Return Berlin 2024 - Full vlog",
-  "channel": "Billy Arlew",
-  "channel_handle": "@billyarlew",
-  "published": "2024-06-05",
-  "category": "vlogs",
-  "tags": []
  }
 ]

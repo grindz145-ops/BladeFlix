@@ -34,18 +34,34 @@ MIN_DURATION_S = 120  # "nothing under a minute or two" (Troy, 2026-11-19)
 
 def fetch_metadata(video_ids):
     """Return {video_id: {width, height, duration}} via one yt-dlp call."""
+    import os
+    import site
     import tempfile
 
     with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False) as f:
         for vid in video_ids:
             f.write(f"https://www.youtube.com/watch?v={vid}\n")
         list_path = f.name
+    # yt-dlp lives in the user site-packages dir (~/.local/lib/...), which
+    # this Python (running as root) does not put on sys.path, so the
+    # `python -m yt_dlp` call below would fail with ModuleNotFoundError
+    # and every video would be kept as "no metadata" (2026-11-30).
+    env = dict(os.environ)
+    user_site = site.getusersitepackages()
+    if user_site and Path(user_site).is_dir():
+        env["PYTHONPATH"] = (user_site + os.pathsep +
+                             env.get("PYTHONPATH", ""))
     proc = subprocess.run(
         [
             sys.executable, "-m", "yt_dlp", "--dump-json", "--no-playlist",
-            "--no-warnings", "--skip-download", "-a", list_path,
+            "--no-warnings", "--skip-download",
+            # Android player client avoids YouTube's web bot-check
+            # ("Sign in to confirm you're not a bot"), which otherwise
+            # makes every video unfetchable (2026-11-29).
+            "--extractor-args", "youtube:player_client=android",
+            "-a", list_path,
         ],
-        capture_output=True, text=True, timeout=1200,
+        capture_output=True, text=True, timeout=1200, env=env,
     )
     meta = {}
     for line in proc.stdout.splitlines():

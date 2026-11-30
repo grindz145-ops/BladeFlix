@@ -65,7 +65,8 @@ CUTOFF_DATE = "2025-11-19"
 NON_EDIT_RE = re.compile(
     r"how to|tutorial|podcast|unboxing|interview|\breviews?\b|vlog|beginner"
     r"|revisit|commentary|\btesting\b|\blesson\b|manifesto"
-    r"|setups?|teaser|trailer|stream test|worth it|grind position|every grind",
+    r"|setups?|teaser|trailer|stream test|worth it|grind position|every grind"
+    r"|flatland practice",
     re.IGNORECASE,
 )
 
@@ -198,6 +199,11 @@ def main():
             vlog_titles_re = channel.get("vlog_titles")
             is_vlog_title = bool(vlog_titles_re) and bool(
                 re.search(vlog_titles_re, title, re.IGNORECASE))
+            # Mex Tour videos always default to vlogs (Troy, 2026-11-29):
+            # Spook Wackadoo's tour dailies and anything similar, on any
+            # channel — the day-by-day tour format is vlog-style.
+            if re.search(r"mex\s*tour", title, re.IGNORECASE):
+                is_vlog_title = True
             if is_podcast_channel or is_podcast_title:
                 suggested_category = "podcasts"
             elif channel.get("podcast_only") is True:
