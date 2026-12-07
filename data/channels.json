@@ -242,7 +242,7 @@
   "default_category": "podcasts",
   "handle": "@jumpstreetpodcast",
   "name": "Jump Street Podcast",
-  "notes": "Austin Paz & Billy O'Neill. YouTube uploads look sparse since late 2025; podcast-first. Podcast channel — all uploads queue as podcasts (2026-11-22).",
+  "notes": "Austin Paz & Billy O'Neill. YouTube uploads look sparse since late 2025; podcast-first. Podcast channel \u2014 all uploads queue as podcasts (2026-11-22).",
   "podcast": true
  },
  {
@@ -293,7 +293,7 @@
   "default_category": "aggressive",
   "handle": "@mushroomblading",
   "name": "Mushroom Blading",
-  "notes": "In updater since site launch (via Spotty Dog sweep). Kamloops BC crew (Todd McInerney, Joey McGarry; Bratteys). Active — MB9 full film Oct 28, 2026. Heavy gear-review/commentary noise; NON_EDIT_RE extended 2026-11-19 for revisit/commentary/testing."
+  "notes": "In updater since site launch (via Spotty Dog sweep). Kamloops BC crew (Todd McInerney, Joey McGarry; Bratteys). Active \u2014 MB9 full film Oct 28, 2026. Heavy gear-review/commentary noise; NON_EDIT_RE extended 2026-11-19 for revisit/commentary/testing."
  },
  {
   "channel_id": "UCbyulMBmwbzr_RqirBeFQbQ",
@@ -677,7 +677,7 @@
   "channel_id": "UC-D22eCj_DaIgwIwQ6CgAMQ",
   "default_category": "vlogs",
   "vlog": true,
-  "notes": "Vlog-first channel (4 the Streets series, Wednesday Sessions). Occasional Jumbo Podcast episodes queue as vlogs — recategorize at review."
+  "notes": "Vlog-first channel (4 the Streets series, Wednesday Sessions). Occasional Jumbo Podcast episodes queue as vlogs \u2014 recategorize at review."
  },
  {
   "name": "Red Eye Wheel Co.",
@@ -817,7 +817,7 @@
   "handle": "@TodayOnInline",
   "channel_id": "UCk2fMjeqAQK_GtS7aSND1_A",
   "default_category": "podcasts",
-  "notes": "Added 2026-11-22 at Troy's request. Chat-format show — uploads queue as podcasts (2026-11-22).",
+  "notes": "Added 2026-11-22 at Troy's request. Chat-format show \u2014 uploads queue as podcasts (2026-11-22).",
   "podcast": true
  },
  {
@@ -842,7 +842,7 @@
   "handle": "@JanWelch",
   "name": "Jan Welch",
   "podcast_titles": "Then And Now Podcast|Let's Talk Rollerblading|Blading Talk",
-  "notes": "Archival channel (classic clips, remasters). Then And Now Podcast 36 + Let's Talk Rollerblading 8 + Blading Talk 3 swept to podcasts 2026-11-23 at Troy's request. The Vault (17 eps) held for Troy's call."
+  "notes": "Archival channel (classic clips, remasters). Then And Now Podcast 36 + Let's Talk Rollerblading 8 + Blading Talk 3 swept to podcasts 2026-11-23 at Troy's request. The Vault (17 eps) added to podcasts 2026-12-06 at Troy's order. 8 remastered full-length films added to movies 2026-12-06, backdated to production year."
  },
  {
   "channel_id": "UC0wgDtL4-zaWUfih0IRj1DQ",
