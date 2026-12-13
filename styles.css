@@ -6,6 +6,7 @@
   --muted: #999;
   --accent: #e50914;
   --accent-hover: #f6121d;
+  --subchannel: #7c5cbf;
   --border: #333;
 }
 
@@ -52,6 +53,21 @@ body {
 }
 .tab:hover { color: var(--text); }
 .tab.active { background: var(--accent); color: #fff; }
+/* Podcasts and Vlogs are separate subchannels, hidden from All —
+   purple with a dashed outline sets them apart from the main categories. */
+.tab[data-category="podcasts"],
+.tab[data-category="vlogs"] {
+  color: #b39ddb;
+  border: 1px dashed var(--subchannel);
+}
+.tab[data-category="podcasts"]:hover,
+.tab[data-category="vlogs"]:hover { color: #d1c4e9; }
+.tab[data-category="podcasts"].active,
+.tab[data-category="vlogs"].active {
+  background: var(--subchannel);
+  border-style: solid;
+  color: #fff;
+}
 
 .search-wrap { margin-left: auto; }
 .yt-link {
@@ -177,6 +193,7 @@ body {
   border-radius: 3px;
 }
 .badge.movie { background: #fff; color: #000; }
+.badge.subchannel { background: var(--subchannel); color: #fff; }
 .duration {
   position: absolute;
   bottom: 8px;
