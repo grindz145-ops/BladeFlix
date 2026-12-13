@@ -76,9 +76,7 @@ function thumbUrl(id) {
 function cardHtml(v) {
   const badge = v.category === "movies"
     ? '<span class="badge movie">Full length</span>'
-    : HIDDEN_FROM_ALL.has(v.category)
-      ? '<span class="badge subchannel">' + CATEGORY_LABELS[v.category] + "</span>"
-      : '<span class="badge">' + CATEGORY_LABELS[v.category] + "</span>";
+    : '<span class="badge">' + CATEGORY_LABELS[v.category] + "</span>";
   const duration = v.duration ? '<span class="duration">' + escapeHtml(v.duration) + "</span>" : "";
   const tags = v.tags.map(t => '<span class="tag">' + escapeHtml(t) + "</span>").join("");
   return (

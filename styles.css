@@ -193,7 +193,6 @@ body {
   border-radius: 3px;
 }
 .badge.movie { background: #fff; color: #000; }
-.badge.subchannel { background: var(--subchannel); color: #fff; }
 .duration {
   position: absolute;
   bottom: 8px;
