@@ -1150,5 +1150,14 @@
   "first_referenced_by": "Troy direct request 2026-12-15",
   "first_seen": "2026-12-15",
   "videos_referenced": 1
+ },
+ {
+  "name": "Spudrolling",
+  "handle": "@spudrolling7000",
+  "channel_id": "UCu1kgXrrtecJPB2iffP-htA",
+  "default_category": "aggressive",
+  "first_referenced_by": "Troy direct request 2026-12-16",
+  "first_seen": "2026-12-16",
+  "videos_referenced": 0
  }
 ]
