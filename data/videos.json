@@ -21784,5 +21784,29 @@
   "published": "2026-10-08",
   "category": "vlogs",
   "tags": []
+ },
+ {
+  "video_id": "tO69Ah-apus",
+  "title": "Same Beat-Geoff Phillip(2008)",
+  "channel": "Spudrolling",
+  "channel_handle": "@spudrolling7000",
+  "published": "2017-03-05",
+  "original_date": "2008-01-01",
+  "original_date_precision": "year",
+  "date_approx": true,
+  "category": "aggressive",
+  "tags": []
+ },
+ {
+  "video_id": "7pxqRH-hO8o",
+  "title": "Paid In Full-Geoff Phillip(2016)",
+  "channel": "Spudrolling",
+  "channel_handle": "@spudrolling7000",
+  "published": "2017-03-05",
+  "original_date": "2016-01-01",
+  "original_date_precision": "year",
+  "date_approx": true,
+  "category": "aggressive",
+  "tags": []
  }
 ]
