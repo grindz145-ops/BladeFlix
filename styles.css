@@ -284,8 +284,23 @@ body {
 
 /* ---------- Small screens ---------- */
 @media (max-width: 640px) {
-  .logo { height: 32px; }
-  .search-wrap { margin-left: 0; width: 100%; }
-  #search { width: 100%; }
+  .header-inner { padding: 8px 12px; gap: 8px 12px; }
+  .logo { height: 24px; }
+  .tabs {
+    order: 3;
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab { font-size: 13px; padding: 5px 10px; white-space: nowrap; flex-shrink: 0; }
+  .yt-link { padding: 5px 10px; font-size: 13px; margin-left: auto; }
+  .yt-icon { width: 16px; height: 16px; }
+  .search-wrap { order: 4; margin-left: 0; width: 100%; }
+  #search { width: 100%; padding: 6px 10px; font-size: 13px; }
+  .main { padding: 16px 12px 40px; }
   .grid { grid-template-columns: 1fr; gap: 16px; }
 }
