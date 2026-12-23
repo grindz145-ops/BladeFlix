@@ -302,5 +302,6 @@ body {
   .search-wrap { order: 4; margin-left: 0; width: 100%; }
   #search { width: 100%; padding: 6px 10px; font-size: 13px; }
   .main { padding: 16px 12px 40px; }
+  .filters { display: none; }
   .grid { grid-template-columns: 1fr; gap: 16px; }
 }

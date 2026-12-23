@@ -4,7 +4,7 @@
 // when offline. Third-party requests (YouTube embeds, thumbnails,
 // the hit counter) always go straight to the network.
 
-const CACHE = 'bladeflix-v5';
+const CACHE = 'bladeflix-v6';
 const CORE_ASSETS = [
   '/',
   '/index.html',
