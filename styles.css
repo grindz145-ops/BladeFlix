@@ -287,8 +287,5 @@ body {
   .logo { height: 32px; }
   .search-wrap { margin-left: 0; width: 100%; }
   #search { width: 100%; }
-  .grid { grid-template-columns: 1fr 1fr; gap: 12px; }
-}
-@media (max-width: 420px) {
-  .grid { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: 1fr; gap: 16px; }
 }
